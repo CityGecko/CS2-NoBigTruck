@@ -8,7 +8,7 @@ No Big Truck / No Big Truck Revisited for Cities: Skylines, rebuilt from scratch
 
 The spiritual successor of No Big Truck for Cities: Skylines. Many thanks to MacSergey, the original author, whose mod's legacy this one carries on in Cities: Skylines II.
 
-Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173481/Windows)
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173481/Windows) · Support: [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/no-big-truck-evo-support.1956397/)
 
 ## Options
 - **General**: main switch, reset of all options
