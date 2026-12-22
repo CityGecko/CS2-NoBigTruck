@@ -12,7 +12,8 @@ Big trucks with a trailer stay away from small shops, offices and homes. Small t
 
 The spiritual successor of No Big Truck for Cities: Skylines. Many thanks to MacSergey, the original author, whose mod's legacy this one carries on in Cities: Skylines II.
 
-How it works
+## How it works
+
 - Shops, offices and homes up to 2 squares wide along the road are set up right after installing. You do not have to do anything.
 - In the options, tab Buildings, tick where big trucks with a trailer should stay away: commercial, offices, residential, industry, warehouses, extractors, service buildings.
 - Other sizes? Set the frontage or depth below the checkbox. Example: frontage 3 means that buildings up to 3 squares wide along the road get small trucks. 0 = no limit: all buildings of this kind.
@@ -20,28 +21,36 @@ How it works
 - Small trucks carry less, so they come more often. Companies order only what fits into a small truck and order again when they need more. No goods are lost.
 - Changes apply to new deliveries. Trucks that are already on the road finish their trip.
 
-Good to know
+## Good to know
+
 - Some goods only exist on big trucks: grain, vegetables, wood, livestock, cotton, fish, minerals, metals, steel, machinery and vehicles. They still come with a big truck, for example vehicles for a car dealer.
 - Cargo stations, harbours and outside connections have no checkbox of their own. They send small trucks only when the other end of the trip is a building you ticked.
 - Industry, warehouses, extractors and service buildings are not ticked after installing, so they get small and big trucks as in the base game. Ticking industry makes the game harder: plastics and timber then come in delivery vans, about five times as many trips. Factories keep less in stock and the industrial streets get busier.
 
-Options
+## Options
+
 - General: main switch and reset of all options.
 - How it works: a short help.
 - Buildings: a checkbox for each kind of building, each with a size limit, and a reset for this tab.
 - Support: log files and test tools. The test tools are off and change nothing in the game.
 
-FAQ
+## FAQ
+
 - I still see a big truck at a shop. Most likely it carries goods that only exist on big trucks, or it was on the road before you changed the options. It may also just be passing by: the mod does not close roads.
 - Can I remove the mod? Yes, at any time. Nothing is saved in the city. New deliveries then work as in the base game.
 - Do the options belong to one city? No, they apply to all your cities.
 - Does it slow down the game? Hardly. In a large test the mod needed about 0.1 ms of 12 to 13 ms per frame.
 - Does it work with other mods? It uses no Harmony. Mods that change how companies order goods or choose their trucks may get in the way.
-- Languages: all languages of the game. Most translations were made with the help of AI, corrections are welcome.
+
+## Languages
+
+All languages of the game, 23 in total. Most translations were made with the help of AI, corrections are welcome.
+
+​
 
 Same idea as No Big Truck Revisited for the first game, written from scratch for Cities: Skylines II.
-Source code and bug reports: https://github.com/CityGecko/CS2-NoBigTruck
-License: GNU GPL v3 or later
+
+Source code and bug reports: [GitHub](https://github.com/CityGecko/CS2-NoBigTruck), GNU General Public License v3 or later.
 
 AI Disclaimer: With release of No Big Truck evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image was created with Microsoft Copilot and adjusted with the help of Anthropic Claude.
 	</LongDescription>
