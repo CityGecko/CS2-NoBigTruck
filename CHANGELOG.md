@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 – first release (not published yet)
+## 1.0.0 – first release (22.12.2026)
 
 For game version 1.7.
 
