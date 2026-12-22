@@ -1,6 +1,6 @@
 ﻿<Publish>
 	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
-	<ModId Value="" />
+	<ModId Value="173481" />
 	<!--Name of the mod to display to players-->
 	<DisplayName Value="No Big Truck evo" />
 	<!--Short description of the mod-->
@@ -9,6 +9,8 @@
 	<!--LongDescription Value="This is a long description" /-->
 	<LongDescription>
 Big trucks with a trailer stay away from small shops, offices and homes. Small trucks bring the goods instead. You decide which kinds of buildings this applies to, and up to which size.
+
+The spiritual successor of No Big Truck for Cities: Skylines. Many thanks to MacSergey, the original author, whose mod's legacy this one carries on in Cities: Skylines II.
 
 How it works
 - Shops, offices and homes up to 2 squares wide along the road are set up right after installing. You do not have to do anything.
@@ -37,7 +39,7 @@ FAQ
 - Does it work with other mods? It uses no Harmony. Mods that change how companies order goods or choose their trucks may get in the way.
 - Languages: all languages of the game. Most translations were made with the help of AI, corrections are welcome.
 
-Same idea as No Big Truck by MacSergey and No Big Truck Revisited for the first game, written from scratch for Cities: Skylines II.
+Same idea as No Big Truck Revisited for the first game, written from scratch for Cities: Skylines II.
 Source code and bug reports: https://github.com/CityGecko/CS2-NoBigTruck
 License: GNU GPL v3 or later
 
@@ -46,19 +48,15 @@ AI Disclaimer: With release of No Big Truck evo 1.0.0, parts of this mod have be
 	<!--Thumbnail-->
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/00-preview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/01-options.jpg" />
 	<!--Tag, can be set multiple times-->
-	<Tag Value="" />
-	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="" />
+	<Tag Value="Code Mod" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
-	<!--Dependency for the mod, can be set multiple times-->
-	<Dependency Id="" />
 	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
-	<RequiredDLC Value="" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
 1.0.0 - first release

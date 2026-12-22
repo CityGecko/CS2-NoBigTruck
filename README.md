@@ -6,6 +6,10 @@ Parts of this mod were developed with the help of AI (Claude by Anthropic). All 
 Big trucks and semi-trailers stay away from buildings that cannot handle them - same idea as
 No Big Truck / No Big Truck Revisited for Cities: Skylines, rebuilt from scratch for the CS2 entity system.
 
+The spiritual successor of No Big Truck for Cities: Skylines. Many thanks to MacSergey, the original author, whose mod's legacy this one carries on in Cities: Skylines II.
+
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173481/Windows)
+
 ## Options
 - **General**: main switch, reset of all options
 - **How it works**: short help
