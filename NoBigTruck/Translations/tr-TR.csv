@@ -1,0 +1,73 @@
+"TAB_GENERAL","Genel"
+"TAB_BUILDINGS","Binalar"
+"TAB_SUPPORT","Destek"
+"MOD_VERSION","Mod sürümü"
+"MOD_VERSION_DESC","Bir sorun bildirirken lütfen belirtin."
+"TAB_HELP","Nasıl kullanılır"
+"HELP_1","1. Binalar sekmesini açın ve römorklu büyük kamyonların uzak durması gereken yerleri işaretleyin. Mağazalar, ofisler ve konutlar zaten işaretlidir."
+"HELP_2","2. Boyut: yol boyunca en fazla 2 kare genişliğindeki mağazalara, ofislere ve konutlara küçük kamyonlar gelir (cephe 2). Onay kutusunun altında cephe genişliğini veya derinliği ayarlayın. 0 = sınır yok: bu türdeki tüm binalar."
+"HELP_3","3. Değişiklik yeni teslimatlar için geçerlidir. Zaten yolda olan kamyonlar seferlerini tamamlar."
+"HELP_4","4. Küçük kamyonlar daha az taşır, bu yüzden daha sık gelir. Çelik veya araçlar gibi yalnızca büyük kamyonlarda bulunan mallar yine büyük kamyonla gelir."
+"HELP_5","5. Seçenekler tüm şehirleriniz için geçerlidir. İstediğiniz zaman değiştirebilirsiniz."
+"GROUP_RESET","Sıfırla"
+"RESET_ALL","Tüm seçenekleri sıfırla"
+"RESET_ALL_DESC","Bu modun tüm seçeneklerini kurulumdan sonraki haline döndürür."
+"RESET_ALL_WARNING","No Big Truck evo'nun tüm seçenekleri sıfırlansın mı?"
+"RESET_BUILDINGS","Binaları sıfırla"
+"RESET_BUILDINGS_DESC","Tüm bina türlerinin işaretlerini ve boyutlarını kurulumdan sonraki haline döndürür. Diğer seçenekler değişmez."
+"RESET_BUILDINGS_WARNING","Binalar sekmesindeki tüm işaretler ve boyutlar sıfırlansın mı?"
+"GROUP_LOG","Günlük dosyaları"
+"OPEN_LOG","Mod günlüğünü aç"
+"OPEN_LOG_DESC","NoBigTruck.log dosyasını açar. Bir sorun bildirirken lütfen bu dosyayı ekleyin."
+"OPEN_GAME_LOG","Oyun günlüğünü aç"
+"OPEN_GAME_LOG_DESC","Oyunun kendi günlüğü olan Player.log dosyasını açar."
+"GROUP_TEST","Test araçları"
+"OPEN_FOLDER","Dosyaların klasörünü aç"
+"OPEN_FOLDER_DESC","ModsData\NoBigTruck klasörünü açar. Kamyon listesi ve kamyon sayımı buraya kaydedilir."
+"GROUP_RULES","Kurallar"
+"GROUP_KINDS","Şuraya veya şuradan tır yok"
+"RULES_ENABLED","Tırları uzak tut"
+"RULES_ENABLED_DESC","Ana anahtar. Römorklu büyük kamyonlar, Binalar sekmesinde işaretlediğiniz binalara gitmez.
+Onların yerine küçük kamyonlar gelir ve daha az sığdığı için daha sık gelir.
+Bazı mallar (tahıl, kereste, çelik, araçlar ...) yalnızca büyük kamyonlarda bulunur. Bunlar yine büyük kamyonla gelir."
+"LOG_STATUS","Kural durumunu günlüğe yaz"
+"LOG_STATUS_DESC","Kaç siparişin küçültüldüğünü ve kaç tırın değiştirildiğini NoBigTruck.log dosyasına yazar (ayrıca her 5 dakikada bir)."
+"KIND_COMMERCIAL","Ticari (mağazalar, restoranlar)"
+"KIND_COMMERCIAL_DESC","Mağazalar ve restoranlar, dairelerin altındakiler de dahil. Mallarını küçük kamyonlarla alırlar.
+İstisna: araba bayileri, çünkü araçlar yalnızca büyük kamyonlarla gelir."
+"KIND_OFFICE","Ofisler"
+"KIND_OFFICE_DESC","Ofisler elektroniği büyük siparişlerle, büyük kamyonla alır. İşaretlenirse küçük kamyon kullanırlar ve daha sık gidip gelirler. Ofislerin inşaat malzemesini de kapsar."
+"KIND_RESIDENTIAL","Konut"
+"KIND_RESIDENTIAL_DESC","Konutlar inşa edilirken kereste ve beton alır. İşaretlenirse bunları küçük kamyonlar getirir."
+"KIND_INDUSTRY","Endüstri"
+"KIND_INDUSTRY_DESC","Sanayi bölgelerindeki fabrikalar, fabrikadan fabrikaya da dahil. Burada yalnızca plastik ve kereste gibi birkaç mal küçük kamyona geçebilir. Fabrika mallarının çoğu yalnızca büyük kamyonlarda bulunur.
+
+Oynaması daha zor: plastik ve kereste bu durumda kamyonetlerle gelir, yaklaşık beş kat daha fazla sefer. Fabrikaların stoğu azalır ve sanayi sokakları daha kalabalık olur."
+"KIND_WAREHOUSE","Depo"
+"KIND_WAREHOUSE_DESC","Sanayi bölgelerindeki depolar. Kargo istasyonları, limanlar ve dış bağlantılar büyük kamyonlarını her zaman korur."
+"KIND_EXTRACTOR","Çıkarım"
+"KIND_EXTRACTOR_DESC","Çiftlikler, ormancılık, maden cevheri ve petrol. Burada pek fark görmezsiniz: mallarının çoğu yalnızca büyük kamyonlarda bulunur veya zaten römorksuz gelir."
+"KIND_SERVICE","Hizmet binaları"
+"KIND_SERVICE_DESC","Hastaneler, okullar ve postaneler gibi kendiniz yerleştirdiğiniz şehir binaları."
+"MAX_FRONT","Maks. cephe (hücre, 0 = sınır yok)"
+"MAX_FRONT_DESC","Bina yol boyunca ne kadar geniş? Kareleri (hücreleri) saymanız yeterli.
+
+Örnek: 3 ayarlarsınız. 1, 2 veya 3 kareli binalara küçük kamyonlar gelir. 4 kareden itibaren büyük kamyonlar da gelebilir.
+0 = sınır yok. Bu türdeki tüm binalar teslimatları yalnızca küçük kamyonlar ve kamyonetlerle alır. Yalnızca büyük kamyonlarda bulunan mallar dışında büyük kamyon gelmez."
+"MAX_DEPTH","Maks. derinlik (hücre, 0 = sınır yok)"
+"MAX_DEPTH_DESC","Arsa yoldan geriye doğru ne kadar uzanıyor? Kareleri (hücreleri) saymanız yeterli.
+
+Örnek: 2 ayarlarsınız. 1 veya 2 kareli arsalara küçük kamyonlar gelir. 3 kareden itibaren büyük kamyonlar da gelebilir.
+0 = derinlik önemli değil.
+
+İpucu: küçük bir mağazanın arkasında büyük bir otopark varsa 0'da bırakın."
+"DUMP_ON_LOAD","Yüklemeden sonra kamyon listesini yaz"
+"DUMP_ON_LOAD_DESC","Bir şehrin yüklenmesi her bittiğinde tüm teslimat kamyonlarını ve oyunun aralarından seçtiği kamyon kombinasyonlarını ModsData\NoBigTruck klasörüne yazar."
+"DUMP_NOW","Kamyon listesini şimdi yaz"
+"DUMP_NOW_DESC","Kamyon listesini hemen yazar. Kamyon kombinasyonları yalnızca bir şehir yüklüyken bilinir."
+"CENSUS_ENABLED","Teslimat kamyonlarını say"
+"CENSUS_ENABLED_DESC","Şehir çalışırken her yeni teslimat kamyonunu kaynağa, hedefe ve boyuta göre sayar ve her 5 dakikada bir şirketlerin stoğunu bir dosyaya yazar. Oyunda hiçbir şeyi değiştirmez."
+"WRITE_CENSUS","Kamyon sayımını şimdi yaz"
+"WRITE_CENSUS_DESC","Sayılan kamyonları ModsData\NoBigTruck klasörüne yazar ve saymaya yeniden başlar."
+"MEASURE_PERF","Performansı ölç"
+"MEASURE_PERF_DESC","Modun kare başına ne kadar zamana ihtiyaç duyduğunu ölçer. Sonuç, kural durumuyla birlikte her 5 dakikada bir veya düğmeyle NoBigTruck.log dosyasına yazılır."

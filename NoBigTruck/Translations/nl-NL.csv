@@ -1,0 +1,73 @@
+"TAB_GENERAL","Algemeen"
+"TAB_BUILDINGS","Gebouwen"
+"TAB_SUPPORT","Ondersteuning"
+"MOD_VERSION","Modversie"
+"MOD_VERSION_DESC","Vermeld deze als je een probleem meldt."
+"TAB_HELP","Zo werkt het"
+"HELP_1","1. Open het tabblad Gebouwen en vink aan waar grote vrachtwagens met aanhanger weg moeten blijven. Winkels, kantoren en woningen zijn al aangevinkt."
+"HELP_2","2. Grootte: winkels, kantoren en woningen tot 2 vakjes langs de weg krijgen kleine vrachtwagens (gevelbreedte 2). Stel de gevelbreedte of diepte in onder het vakje. 0 = geen grens: alle gebouwen van deze soort."
+"HELP_3","3. De wijziging geldt voor nieuwe leveringen. Vrachtwagens die al onderweg zijn, maken hun rit af."
+"HELP_4","4. Kleine vrachtwagens vervoeren minder, dus komen ze vaker. Goederen die alleen op grote vrachtwagens bestaan, zoals staal of voertuigen, komen nog steeds met een grote vrachtwagen."
+"HELP_5","5. De opties gelden voor al je steden. Je kunt ze altijd wijzigen."
+"GROUP_RESET","Terugzetten"
+"RESET_ALL","Alle opties terugzetten"
+"RESET_ALL_DESC","Zet alle opties van deze mod terug zoals ze na de installatie waren."
+"RESET_ALL_WARNING","Alle opties van No Big Truck evo terugzetten?"
+"RESET_BUILDINGS","Gebouwen terugzetten"
+"RESET_BUILDINGS_DESC","Zet de vinkjes en afmetingen van alle gebouwsoorten terug zoals ze na de installatie waren. Alle andere opties blijven zoals ze zijn."
+"RESET_BUILDINGS_WARNING","Alle vinkjes en afmetingen op het tabblad Gebouwen terugzetten?"
+"GROUP_LOG","Logbestanden"
+"OPEN_LOG","Modlogboek openen"
+"OPEN_LOG_DESC","Opent NoBigTruck.log. Voeg dit bestand toe als je een probleem meldt."
+"OPEN_GAME_LOG","Spellogboek openen"
+"OPEN_GAME_LOG_DESC","Opent Player.log, het logboek van het spel zelf."
+"GROUP_TEST","Testhulpmiddelen"
+"OPEN_FOLDER","Map met de bestanden openen"
+"OPEN_FOLDER_DESC","Opent ModsData\NoBigTruck. De vrachtwagenlijst en de vrachtwagentelling worden daar opgeslagen."
+"GROUP_RULES","Regels"
+"GROUP_KINDS","Geen opleggers van of naar"
+"RULES_ENABLED","Opleggers weghouden"
+"RULES_ENABLED_DESC","Hoofdschakelaar. Grote vrachtwagens met aanhanger rijden niet naar de gebouwen die je op het tabblad Gebouwen aanvinkt.
+In plaats daarvan komen kleine vrachtwagens, en vaker, omdat er minder in past.
+Sommige goederen (graan, hout, staal, voertuigen ...) bestaan alleen op grote vrachtwagens. Die komen nog steeds met een grote vrachtwagen."
+"LOG_STATUS","Regelstatus naar logboek schrijven"
+"LOG_STATUS_DESC","Schrijft naar NoBigTruck.log hoeveel bestellingen kleiner zijn gemaakt en hoeveel opleggers zijn omgewisseld (ook elke 5 minuten)."
+"KIND_COMMERCIAL","Commercieel (winkels, restaurants)"
+"KIND_COMMERCIAL_DESC","Winkels en restaurants, ook die onder woningen. Ze halen hun goederen op met kleine vrachtwagens.
+Uitzondering: autodealers, want voertuigen komen alleen op grote vrachtwagens."
+"KIND_OFFICE","Kantoren"
+"KIND_OFFICE_DESC","Kantoren halen elektronica op, grote bestellingen met een grote vrachtwagen. Aangevinkt gebruiken ze kleine vrachtwagens en rijden ze vaker. Geldt ook voor bouwmateriaal voor kantoren."
+"KIND_RESIDENTIAL","Woningen"
+"KIND_RESIDENTIAL_DESC","Woningen krijgen hout en beton terwijl ze gebouwd worden. Aangevinkt brengen kleine vrachtwagens het."
+"KIND_INDUSTRY","Industrie"
+"KIND_INDUSTRY_DESC","Fabrieken in industriezones, ook van fabriek naar fabriek. Hier kunnen maar weinig goederen naar kleine vrachtwagens, zoals plastic en hout. De meeste fabrieksgoederen bestaan alleen op grote vrachtwagens.
+
+Moeilijker spelen: plastic en hout komen dan met bestelbusjes, ongeveer vijf keer zoveel ritten. Fabrieken hebben minder voorraad en de industriestraten worden drukker."
+"KIND_WAREHOUSE","Magazijn"
+"KIND_WAREHOUSE_DESC","Magazijnen in industriezones. Vrachtstations, havens en buitenverbindingen houden altijd hun grote vrachtwagens."
+"KIND_EXTRACTOR","Winning"
+"KIND_EXTRACTOR_DESC","Boerderijen, bosbouw, erts en olie. Hier merk je nauwelijks verschil: de meeste van hun goederen bestaan alleen op grote vrachtwagens of komen al zonder aanhanger."
+"KIND_SERVICE","Dienstgebouwen"
+"KIND_SERVICE_DESC","Stadsgebouwen die je zelf plaatst, zoals ziekenhuizen, scholen en postkantoren."
+"MAX_FRONT","Max. gevelbreedte (vakken, 0 = geen grens)"
+"MAX_FRONT_DESC","Hoe breed is het gebouw langs de weg? Tel gewoon de vakjes.
+
+Voorbeeld: je stelt 3 in. Gebouwen met 1, 2 of 3 vakjes krijgen kleine vrachtwagens. Vanaf 4 vakjes kunnen ook grote vrachtwagens komen.
+0 = geen grens. Alle gebouwen van deze soort krijgen hun leveringen alleen met kleine vrachtwagens en bestelwagens. Er komen geen grote vrachtwagens, behalve met goederen die alleen op grote vrachtwagens bestaan."
+"MAX_DEPTH","Max. diepte (vakken, 0 = geen grens)"
+"MAX_DEPTH_DESC","Hoe ver loopt het perceel vanaf de weg naar achteren? Tel gewoon de vakjes.
+
+Voorbeeld: je stelt 2 in. Percelen met 1 of 2 vakjes krijgen kleine vrachtwagens. Vanaf 3 vakjes kunnen ook grote vrachtwagens komen.
+0 = diepte maakt niet uit.
+
+Tip: laat 0 staan als een kleine winkel een grote parkeerplaats achter zich heeft."
+"DUMP_ON_LOAD","Vrachtwagenlijst schrijven na laden"
+"DUMP_ON_LOAD_DESC","Schrijft elke keer dat een stad klaar is met laden alle bezorgwagens en de vrachtwagencombinaties waaruit het spel kiest naar ModsData\NoBigTruck."
+"DUMP_NOW","Vrachtwagenlijst nu schrijven"
+"DUMP_NOW_DESC","Schrijft de vrachtwagenlijst meteen. De vrachtwagencombinaties zijn alleen bekend terwijl een stad geladen is."
+"CENSUS_ENABLED","Bezorgwagens tellen"
+"CENSUS_ENABLED_DESC","Telt elke nieuwe bezorgwagen naar herkomst, bestemming en grootte terwijl de stad draait, en schrijft elke 5 minuten de voorraad van de bedrijven naar een bestand. Verandert niets in het spel."
+"WRITE_CENSUS","Vrachtwagentelling nu schrijven"
+"WRITE_CENSUS_DESC","Schrijft de getelde vrachtwagens naar ModsData\NoBigTruck en begint opnieuw te tellen."
+"MEASURE_PERF","Prestaties meten"
+"MEASURE_PERF_DESC","Meet hoeveel tijd de mod per frame nodig heeft. Het resultaat wordt met de regelstatus naar NoBigTruck.log geschreven, elke 5 minuten of met de knop."

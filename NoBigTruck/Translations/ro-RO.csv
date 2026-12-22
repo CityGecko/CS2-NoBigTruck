@@ -1,0 +1,73 @@
+"TAB_GENERAL","General"
+"TAB_BUILDINGS","Clădiri"
+"TAB_SUPPORT","Asistență"
+"MOD_VERSION","Versiunea modului"
+"MOD_VERSION_DESC","Menționeaz-o când raportezi o problemă."
+"TAB_HELP","Cum se folosește"
+"HELP_1","1. Deschide fila Clădiri și bifează unde camioanele mari cu remorcă nu trebuie să ajungă. Magazinele, birourile și locuințele sunt deja bifate."
+"HELP_2","2. Mărime: magazinele, birourile și locuințele de până la 2 pătrățele de-a lungul drumului primesc camioane mici (fațadă 2). Setează fațada sau adâncimea sub caseta de bifat. 0 = fără limită: toate clădirile de acest tip."
+"HELP_3","3. Schimbarea se aplică livrărilor noi. Camioanele aflate deja pe drum își termină cursa."
+"HELP_4","4. Camioanele mici duc mai puțin, așa că vin mai des. Mărfurile care există doar pe camioane mari, ca oțelul sau vehiculele, vin în continuare cu un camion mare."
+"HELP_5","5. Opțiunile se aplică tuturor orașelor tale. Le poți schimba oricând."
+"GROUP_RESET","Resetare"
+"RESET_ALL","Resetează toate opțiunile"
+"RESET_ALL_DESC","Readuce toate opțiunile acestui mod la starea de după instalare."
+"RESET_ALL_WARNING","Resetezi toate opțiunile No Big Truck evo?"
+"RESET_BUILDINGS","Resetează clădirile"
+"RESET_BUILDINGS_DESC","Readuce bifele și mărimile tuturor tipurilor de clădiri la starea de după instalare. Celelalte opțiuni nu se schimbă."
+"RESET_BUILDINGS_WARNING","Resetezi toate bifele și mărimile din fila Clădiri?"
+"GROUP_LOG","Fișiere jurnal"
+"OPEN_LOG","Deschide jurnalul modului"
+"OPEN_LOG_DESC","Deschide NoBigTruck.log. Atașează acest fișier când raportezi o problemă."
+"OPEN_GAME_LOG","Deschide jurnalul jocului"
+"OPEN_GAME_LOG_DESC","Deschide Player.log, jurnalul jocului însuși."
+"GROUP_TEST","Instrumente de test"
+"OPEN_FOLDER","Deschide dosarul cu fișiere"
+"OPEN_FOLDER_DESC","Deschide ModsData\NoBigTruck. Acolo se salvează lista camioanelor și numărătoarea camioanelor."
+"GROUP_RULES","Reguli"
+"GROUP_KINDS","Fără semiremorci spre sau dinspre"
+"RULES_ENABLED","Ține semiremorcile departe"
+"RULES_ENABLED_DESC","Comutator principal. Camioanele mari cu remorcă nu merg la clădirile pe care le bifezi în fila Clădiri.
+În locul lor vin camioane mici, mai des, pentru că încape mai puțin.
+Unele mărfuri (cereale, lemn, oțel, vehicule ...) există doar pe camioane mari. Acestea vin în continuare cu un camion mare."
+"LOG_STATUS","Scrie starea regulilor în jurnal"
+"LOG_STATUS_DESC","Scrie în NoBigTruck.log câte comenzi au fost micșorate și câte semiremorci au fost înlocuite (și la fiecare 5 minute)."
+"KIND_COMMERCIAL","Comercial (magazine, restaurante)"
+"KIND_COMMERCIAL_DESC","Magazine și restaurante, și cele de sub apartamente. Își ridică marfa cu camioane mici.
+Excepție: reprezentanțele auto, pentru că vehiculele vin doar pe camioane mari."
+"KIND_OFFICE","Birouri"
+"KIND_OFFICE_DESC","Birourile ridică electronice în comenzi mari, cu un camion mare. Dacă e bifat, folosesc camioane mici și circulă mai des. Include și materialele de construcție pentru birouri."
+"KIND_RESIDENTIAL","Rezidențial"
+"KIND_RESIDENTIAL_DESC","Locuințele primesc lemn și beton cât sunt construite. Dacă e bifat, le aduc camioane mici."
+"KIND_INDUSTRY","Industrie"
+"KIND_INDUSTRY_DESC","Fabrici în zonele industriale, și de la fabrică la fabrică. Aici doar puține mărfuri pot trece pe camioane mici, ca plasticul și cheresteaua. Majoritatea mărfurilor din fabrici există doar pe camioane mari.
+
+Mai greu de jucat: plasticul și cheresteaua vin atunci cu dube, cam de cinci ori mai multe curse. Fabricile au stocuri mai mici, iar străzile industriale sunt mai aglomerate."
+"KIND_WAREHOUSE","Depozit"
+"KIND_WAREHOUSE_DESC","Depozite în zonele industriale. Stațiile de marfă, porturile și conexiunile exterioare își păstrează mereu camioanele mari."
+"KIND_EXTRACTOR","Extracție"
+"KIND_EXTRACTOR_DESC","Ferme, silvicultură, minereu și petrol. Aici abia vei vedea vreo diferență: majoritatea mărfurilor lor există doar pe camioane mari sau vin deja fără remorcă."
+"KIND_SERVICE","Clădiri de servicii"
+"KIND_SERVICE_DESC","Clădiri ale orașului pe care le amplasezi singur, ca spitale, școli și oficii poștale."
+"MAX_FRONT","Fațadă max. (celule, 0 = fără limită)"
+"MAX_FRONT_DESC","Cât de lată e clădirea de-a lungul drumului? Numără pur și simplu pătrățelele (celulele).
+
+Exemplu: setezi 3. Clădirile cu 1, 2 sau 3 pătrățele primesc camioane mici. De la 4 pătrățele pot veni și camioane mari.
+0 = fără limită. Toate clădirile de acest tip primesc livrări doar cu camioane mici și dube. Nu vin camioane mari, cu excepția mărfurilor care există doar pe camioane mari."
+"MAX_DEPTH","Adâncime max. (celule, 0 = fără limită)"
+"MAX_DEPTH_DESC","Cât de adânc se întinde lotul de la drum? Numără pur și simplu pătrățelele (celulele).
+
+Exemplu: setezi 2. Loturile cu 1 sau 2 pătrățele primesc camioane mici. De la 3 pătrățele pot veni și camioane mari.
+0 = adâncimea nu contează.
+
+Sfat: las-o la 0 dacă un magazin mic are o parcare mare în spate."
+"DUMP_ON_LOAD","Scrie lista camioanelor după încărcare"
+"DUMP_ON_LOAD_DESC","De fiecare dată când un oraș s-a încărcat, scrie în ModsData\NoBigTruck toate camioanele de livrare și combinațiile de camioane dintre care alege jocul."
+"DUMP_NOW","Scrie lista camioanelor acum"
+"DUMP_NOW_DESC","Scrie imediat lista camioanelor. Combinațiile de camioane sunt cunoscute doar cât timp un oraș este încărcat."
+"CENSUS_ENABLED","Numără camioanele de livrare"
+"CENSUS_ENABLED_DESC","Cât timp orașul rulează, numără fiecare camion de livrare nou după sursă, destinație și mărime și scrie stocurile firmelor într-un fișier la fiecare 5 minute. Nu schimbă nimic în joc."
+"WRITE_CENSUS","Scrie numărătoarea camioanelor acum"
+"WRITE_CENSUS_DESC","Scrie camioanele numărate în ModsData\NoBigTruck și începe numărătoarea din nou."
+"MEASURE_PERF","Măsoară performanța"
+"MEASURE_PERF_DESC","Măsoară cât timp are nevoie modul pe cadru. Rezultatul este scris în NoBigTruck.log împreună cu starea regulilor, la fiecare 5 minute sau cu butonul."

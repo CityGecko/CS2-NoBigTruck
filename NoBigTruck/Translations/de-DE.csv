@@ -1,0 +1,73 @@
+"TAB_GENERAL","Allgemein"
+"TAB_BUILDINGS","Gebäude"
+"TAB_SUPPORT","Support"
+"MOD_VERSION","Mod-Version"
+"MOD_VERSION_DESC","Bitte angeben, wenn du ein Problem meldest."
+"TAB_HELP","So funktioniert es"
+"HELP_1","1. Öffne den Reiter Gebäude und hake an, wo große Lkw mit Anhänger wegbleiben sollen. Läden, Büros und Wohnhäuser sind schon angehakt."
+"HELP_2","2. Größe: Läden, Büros und Wohnhäuser bis 2 Kästchen an der Straße bekommen kleine Lkw (Front 2). Stell unter dem Häkchen die Front oder die Tiefe ein. 0 = ohne Grenze: alle Gebäude dieser Art."
+"HELP_3","3. Die Änderung gilt für neue Lieferungen. Lkw, die schon unterwegs sind, fahren ihre Tour zu Ende."
+"HELP_4","4. In kleine Lkw passt weniger, darum kommen sie öfter. Waren, die es nur auf großen Lkw gibt, zum Beispiel Stahl oder Fahrzeuge, kommen weiterhin mit dem großen."
+"HELP_5","5. Die Optionen gelten für alle deine Städte. Du kannst sie jederzeit ändern."
+"GROUP_RESET","Zurücksetzen"
+"RESET_ALL","Alle Optionen zurücksetzen"
+"RESET_ALL_DESC","Stellt alle Optionen dieser Mod so ein, wie sie nach der Installation waren."
+"RESET_ALL_WARNING","Alle Optionen von No Big Truck evo zurücksetzen?"
+"RESET_BUILDINGS","Gebäude zurücksetzen"
+"RESET_BUILDINGS_DESC","Stellt die Häkchen und Größen aller Gebäudearten so ein, wie sie nach der Installation waren. Alle anderen Optionen bleiben, wie sie sind."
+"RESET_BUILDINGS_WARNING","Alle Häkchen und Größen im Reiter „Gebäude“ zurücksetzen?"
+"GROUP_LOG","Logdateien"
+"OPEN_LOG","Mod-Log öffnen"
+"OPEN_LOG_DESC","Öffnet NoBigTruck.log. Bitte häng diese Datei an, wenn du ein Problem meldest."
+"OPEN_GAME_LOG","Spiel-Log öffnen"
+"OPEN_GAME_LOG_DESC","Öffnet Player.log, das Log des Spiels selbst."
+"GROUP_TEST","Testwerkzeuge"
+"OPEN_FOLDER","Ordner mit den Dateien öffnen"
+"OPEN_FOLDER_DESC","Öffnet ModsData\NoBigTruck. Dort liegen die Lkw-Liste und die Lkw-Zählung."
+"GROUP_RULES","Regeln"
+"GROUP_KINDS","Keine Sattelzüge von und zu"
+"RULES_ENABLED","Sattelzüge fernhalten"
+"RULES_ENABLED_DESC","Hauptschalter. Große Lkw mit Anhänger bleiben von den Gebäuden weg, die du im Reiter Gebäude anhakst.
+Stattdessen kommen kleine Lkw, und zwar öfter, weil weniger hineinpasst.
+Manche Waren (Getreide, Holz, Stahl, Fahrzeuge ...) gibt es nur auf großen Lkw. Die kommen weiterhin mit dem großen."
+"LOG_STATUS","Regelstatus ins Log schreiben"
+"LOG_STATUS_DESC","Schreibt in NoBigTruck.log, wie viele Bestellungen verkleinert und wie viele Sattelzüge getauscht wurden (passiert auch alle 5 Minuten von selbst)."
+"KIND_COMMERCIAL","Gewerbe (Läden, Restaurants)"
+"KIND_COMMERCIAL_DESC","Läden und Restaurants, auch die unter Wohnungen. Sie holen ihre Waren mit kleinen Lkw ab.
+Ausnahme: Autohäuser, denn Fahrzeuge kommen nur auf großen Lkw."
+"KIND_OFFICE","Büros"
+"KIND_OFFICE_DESC","Büros holen Elektronik ab, große Mengen mit einem großen Lkw. Mit Häkchen nehmen sie kleine Lkw und fahren öfter. Gilt auch für Baumaterial für Büros."
+"KIND_RESIDENTIAL","Wohnen"
+"KIND_RESIDENTIAL_DESC","Wohnhäuser bekommen Holzbalken und Beton, solange sie gebaut werden. Mit Häkchen bringen das kleine Lkw."
+"KIND_INDUSTRY","Industrie"
+"KIND_INDUSTRY_DESC","Fabriken in Industriezonen, auch von Fabrik zu Fabrik. Nur wenige Waren können hier auf kleine Lkw wechseln, zum Beispiel Kunststoff und Holzbalken. Die meisten Fabrikwaren gibt es nur auf großen Lkw.
+
+Schwieriger zu spielen: Kunststoff und Holzbalken kommen dann im Lieferwagen, das sind etwa fünfmal so viele Fahrten. Die Fabriken haben weniger auf Lager und auf den Straßen im Industriegebiet ist mehr los."
+"KIND_WAREHOUSE","Warenlager"
+"KIND_WAREHOUSE_DESC","Lager in Industriezonen. Güterbahnhöfe, Häfen und Außenverbindungen behalten immer ihre großen Lkw."
+"KIND_EXTRACTOR","Rohstoffförderung"
+"KIND_EXTRACTOR_DESC","Landwirtschaft, Forst, Erz und Öl. Hier siehst du kaum einen Unterschied: Die meisten Waren gibt es nur auf großen Lkw, oder sie kommen schon ohne Anhänger."
+"KIND_SERVICE","Dienstgebäude"
+"KIND_SERVICE_DESC","Städtische Gebäude, die du selbst platzierst, zum Beispiel Krankenhäuser, Schulen und Post."
+"MAX_FRONT","Max. Front (Zellen, 0 = ohne Grenze)"
+"MAX_FRONT_DESC","Wie breit ist das Gebäude an der Straße? Zähl einfach die Kästchen (Zellen).
+
+Beispiel: Du stellst 3 ein. Zu Gebäuden mit 1, 2 oder 3 Kästchen fahren kleine Lkw. Ab 4 Kästchen dürfen auch große kommen.
+0 = ohne Grenze. Alle Gebäude dieser Art bekommen ihre Lieferungen nur mit kleinen Lkw und Lieferwagen. Es kommen keine großen Lkw, außer mit Waren, die es nur auf großen Lkw gibt."
+"MAX_DEPTH","Max. Tiefe (Zellen, 0 = ohne Grenze)"
+"MAX_DEPTH_DESC","Wie weit reicht das Grundstück nach hinten? Zähl einfach die Kästchen (Zellen).
+
+Beispiel: Du stellst 2 ein. Zu Grundstücken mit 1 oder 2 Kästchen fahren kleine Lkw. Ab 3 Kästchen dürfen auch große kommen.
+0 = die Tiefe ist egal.
+
+Tipp: Lass 0 stehen, wenn ein kleiner Laden hinten einen großen Parkplatz hat."
+"DUMP_ON_LOAD","Lkw-Liste nach dem Laden schreiben"
+"DUMP_ON_LOAD_DESC","Schreibt nach jedem Laden einer Stadt alle Liefer-Lkw und die Gespanne, aus denen das Spiel wählt, nach ModsData\NoBigTruck."
+"DUMP_NOW","Lkw-Liste jetzt schreiben"
+"DUMP_NOW_DESC","Schreibt die Lkw-Liste sofort. Die Gespanne sind nur bekannt, solange eine Stadt geladen ist."
+"CENSUS_ENABLED","Liefer-Lkw zählen"
+"CENSUS_ENABLED_DESC","Zählt jeden neuen Liefer-Lkw nach Herkunft, Ziel und Größe, während die Stadt läuft, und schreibt alle 5 Minuten die Lager der Betriebe in eine Datei. Ändert nichts im Spiel."
+"WRITE_CENSUS","Lkw-Zählung jetzt schreiben"
+"WRITE_CENSUS_DESC","Schreibt die gezählten Lkw nach ModsData\NoBigTruck und beginnt neu zu zählen."
+"MEASURE_PERF","Leistung messen"
+"MEASURE_PERF_DESC","Misst, wie viel Zeit die Mod pro Bild braucht. Das Ergebnis steht mit dem Regelstatus in NoBigTruck.log, alle 5 Minuten oder per Knopf."

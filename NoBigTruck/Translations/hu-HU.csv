@@ -1,0 +1,73 @@
+"TAB_GENERAL","Általános"
+"TAB_BUILDINGS","Épületek"
+"TAB_SUPPORT","Támogatás"
+"MOD_VERSION","Mod verziója"
+"MOD_VERSION_DESC","Add meg, amikor hibát jelentesz."
+"TAB_HELP","Így működik"
+"HELP_1","1. Nyisd meg az Épületek fület, és jelöld be, hova ne menjenek a nagy, pótkocsis teherautók. Az üzletek, irodák és lakóházak már be vannak jelölve."
+"HELP_2","2. Méret: az út mentén legfeljebb 2 négyzet széles üzletek, irodák és lakóházak kis teherautókat kapnak (homlokzat 2). Állítsd be a homlokzat szélességét vagy a mélységet a jelölőnégyzet alatt. 0 = nincs korlát: az ilyen típusú összes épület."
+"HELP_3","3. A változás az új szállításokra érvényes. A már úton lévő teherautók befejezik a fuvarjukat."
+"HELP_4","4. A kis teherautók kevesebbet visznek, ezért gyakrabban jönnek. Azok az áruk, amelyek csak nagy teherautón léteznek, például az acél vagy a járművek, továbbra is nagy teherautóval érkeznek."
+"HELP_5","5. A beállítások minden városodra érvényesek. Bármikor módosíthatod őket."
+"GROUP_RESET","Visszaállítás"
+"RESET_ALL","Minden beállítás visszaállítása"
+"RESET_ALL_DESC","A mod összes beállítását a telepítés utáni állapotra állítja vissza."
+"RESET_ALL_WARNING","Visszaállítod a No Big Truck evo összes beállítását?"
+"RESET_BUILDINGS","Épületek visszaállítása"
+"RESET_BUILDINGS_DESC","Az összes épülettípus jelölését és méretét a telepítés utáni állapotra állítja vissza. A többi beállítás nem változik."
+"RESET_BUILDINGS_WARNING","Visszaállítod az összes jelölést és méretet az Épületek fülön?"
+"GROUP_LOG","Naplófájlok"
+"OPEN_LOG","A mod naplójának megnyitása"
+"OPEN_LOG_DESC","Megnyitja a NoBigTruck.log fájlt. Hibajelentéskor csatold ezt a fájlt."
+"OPEN_GAME_LOG","A játék naplójának megnyitása"
+"OPEN_GAME_LOG_DESC","Megnyitja a Player.log fájlt, magának a játéknak a naplóját."
+"GROUP_TEST","Tesztelőeszközök"
+"OPEN_FOLDER","A fájlok mappájának megnyitása"
+"OPEN_FOLDER_DESC","Megnyitja a ModsData\NoBigTruck mappát. A teherautólista és a teherautó-számlálás ide kerül."
+"GROUP_RULES","Szabályok"
+"GROUP_KINDS","Nincs nyerges vontató ide vagy innen"
+"RULES_ENABLED","Nyerges vontatók távoltartása"
+"RULES_ENABLED_DESC","Főkapcsoló. A nagy, pótkocsis teherautók nem mennek azokhoz az épületekhez, amelyeket az Épületek fülön bejelölsz.
+Helyettük kis teherautók jönnek, gyakrabban, mert kevesebb fér beléjük.
+Néhány áru (gabona, fa, acél, járművek ...) csak nagy teherautón létezik. Ezek továbbra is nagy teherautóval érkeznek."
+"LOG_STATUS","Szabályállapot írása a naplóba"
+"LOG_STATUS_DESC","Beírja a NoBigTruck.log fájlba, hány rendelést csökkentett és hány nyerges vontatót cserélt le (5 percenként is)."
+"KIND_COMMERCIAL","Kereskedelmi (üzletek, éttermek)"
+"KIND_COMMERCIAL_DESC","Üzletek és éttermek, a lakások alattiak is. Kis teherautókkal hozzák el az árujukat.
+Kivétel: autókereskedések, mert a járművek csak nagy teherautón érkeznek."
+"KIND_OFFICE","Irodák"
+"KIND_OFFICE_DESC","Az irodák elektronikát hoznak el nagy rendelésekben, nagy teherautóval. Bejelölve kis teherautókat használnak, és gyakrabban járnak. Az irodák építőanyagára is vonatkozik."
+"KIND_RESIDENTIAL","Lakóövezet"
+"KIND_RESIDENTIAL_DESC","A lakóházak építés közben fát és betont kapnak. Bejelölve kis teherautók hozzák."
+"KIND_INDUSTRY","Ipar"
+"KIND_INDUSTRY_DESC","Gyárak az ipari övezetekben, gyárak között is. Itt csak kevés áru válthat kis teherautóra, például a műanyag és a faanyag. A gyári áruk többsége csak nagy teherautón létezik.
+
+Nehezebb játék: a műanyag és a faanyag ekkor kisteherautókkal jön, nagyjából ötször annyi fuvarral. A gyáraknak kisebb a készlete, és az ipari utcák forgalmasabbak."
+"KIND_WAREHOUSE","Raktár"
+"KIND_WAREHOUSE_DESC","Raktárak az ipari övezetekben. A teherpályaudvarok, kikötők és külső kapcsolatok mindig megtartják nagy teherautóikat."
+"KIND_EXTRACTOR","Kitermelés"
+"KIND_EXTRACTOR_DESC","Farmok, erdőgazdálkodás, érc és olaj. Itt alig látsz különbséget: áruik többsége csak nagy teherautón létezik, vagy már eleve pótkocsi nélkül jön."
+"KIND_SERVICE","Szolgáltatási épületek"
+"KIND_SERVICE_DESC","Városi épületek, amelyeket te magad helyezel el, például kórházak, iskolák és postahivatalok."
+"MAX_FRONT","Max. homlokzat (cella, 0 = nincs korlát)"
+"MAX_FRONT_DESC","Milyen széles az épület az út mentén? Csak számold meg a négyzeteket (cellákat).
+
+Példa: 3-at állítasz be. Az 1, 2 vagy 3 négyzetes épületek kis teherautókat kapnak. 4 négyzettől nagy teherautók is jöhetnek.
+0 = nincs korlát. Az ilyen típusú összes épület csak kis teherautókkal és furgonokkal kap szállítmányt. Nagy teherautók nem jönnek, kivéve azokkal az árukkal, amelyek csak nagy teherautón léteznek."
+"MAX_DEPTH","Max. mélység (cella, 0 = nincs korlát)"
+"MAX_DEPTH_DESC","Milyen mélyen nyúlik be a telek az úttól? Csak számold meg a négyzeteket (cellákat).
+
+Példa: 2-t állítasz be. Az 1 vagy 2 négyzetes telkek kis teherautókat kapnak. 3 négyzettől nagy teherautók is jöhetnek.
+0 = a mélység nem számít.
+
+Tipp: hagyd 0-n, ha egy kis üzlet mögött nagy parkoló van."
+"DUMP_ON_LOAD","Teherautólista írása betöltés után"
+"DUMP_ON_LOAD_DESC","Minden alkalommal, amikor egy város betöltődött, a ModsData\NoBigTruck mappába írja az összes szállítójárművet és a teherautó-kombinációkat, amelyek közül a játék választ."
+"DUMP_NOW","Teherautólista írása most"
+"DUMP_NOW_DESC","Azonnal megírja a teherautólistát. A teherautó-kombinációk csak betöltött város mellett ismertek."
+"CENSUS_ENABLED","Szállítójárművek számlálása"
+"CENSUS_ENABLED_DESC","A város futása közben forrás, cél és méret szerint megszámol minden új szállítójárművet, és 5 percenként fájlba írja a cégek készletét. A játékban semmit sem változtat."
+"WRITE_CENSUS","Teherautó-számlálás írása most"
+"WRITE_CENSUS_DESC","A megszámolt teherautókat a ModsData\NoBigTruck mappába írja, és újrakezdi a számlálást."
+"MEASURE_PERF","Teljesítmény mérése"
+"MEASURE_PERF_DESC","Méri, mennyi időre van szüksége a modnak képkockánként. Az eredmény a szabályállapottal együtt kerül a NoBigTruck.log fájlba, 5 percenként vagy a gombbal."

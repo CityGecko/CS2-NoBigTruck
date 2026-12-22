@@ -1,0 +1,73 @@
+"TAB_GENERAL","Obecné"
+"TAB_BUILDINGS","Budovy"
+"TAB_SUPPORT","Podpora"
+"MOD_VERSION","Verze modu"
+"MOD_VERSION_DESC","Uveďte ji, když hlásíte problém."
+"TAB_HELP","Jak se to používá"
+"HELP_1","1. Otevřete záložku Budovy a zaškrtněte, kam nemají jezdit velké nákladní vozy s návěsem. Obchody, kanceláře a obytné domy jsou už zaškrtnuté."
+"HELP_2","2. Velikost: obchody, kanceláře a obytné domy do 2 čtverečků podél silnice dostávají malé nákladní vozy (průčelí 2). Nastavte šířku průčelí nebo hloubku pod zaškrtávacím polem. 0 = bez omezení: všechny budovy tohoto druhu."
+"HELP_3","3. Změna platí pro nové dodávky. Nákladní vozy, které už jsou na cestě, svou jízdu dokončí."
+"HELP_4","4. Malé nákladní vozy vezou méně, takže jezdí častěji. Zboží, které existuje jen na velkých nákladních vozech, například ocel nebo vozidla, stále přijíždí velkým vozem."
+"HELP_5","5. Nastavení platí pro všechna vaše města. Můžete je kdykoli změnit."
+"GROUP_RESET","Obnovení"
+"RESET_ALL","Obnovit všechna nastavení"
+"RESET_ALL_DESC","Vrátí všechna nastavení tohoto modu do stavu po instalaci."
+"RESET_ALL_WARNING","Obnovit všechna nastavení No Big Truck evo?"
+"RESET_BUILDINGS","Obnovit budovy"
+"RESET_BUILDINGS_DESC","Vrátí zaškrtnutí a velikosti všech druhů budov do stavu po instalaci. Ostatní nastavení se nezmění."
+"RESET_BUILDINGS_WARNING","Obnovit všechna zaškrtnutí a velikosti na záložce Budovy?"
+"GROUP_LOG","Soubory protokolu"
+"OPEN_LOG","Otevřít protokol modu"
+"OPEN_LOG_DESC","Otevře NoBigTruck.log. Když hlásíte problém, přiložte tento soubor."
+"OPEN_GAME_LOG","Otevřít protokol hry"
+"OPEN_GAME_LOG_DESC","Otevře Player.log, protokol samotné hry."
+"GROUP_TEST","Testovací nástroje"
+"OPEN_FOLDER","Otevřít složku se soubory"
+"OPEN_FOLDER_DESC","Otevře ModsData\NoBigTruck. Ukládá se tam seznam nákladních vozů a sčítání nákladních vozů."
+"GROUP_RULES","Pravidla"
+"GROUP_KINDS","Žádné návěsy do ani z"
+"RULES_ENABLED","Držet návěsy pryč"
+"RULES_ENABLED_DESC","Hlavní vypínač. Velké nákladní vozy s návěsem nejezdí k budovám, které zaškrtnete na záložce Budovy.
+Místo nich přijíždějí malé nákladní vozy, a to častěji, protože se do nich vejde méně.
+Některé zboží (obilí, dřevo, ocel, vozidla ...) existuje jen na velkých nákladních vozech. To stále přijíždí velkým vozem."
+"LOG_STATUS","Zapsat stav pravidel do protokolu"
+"LOG_STATUS_DESC","Zapíše do NoBigTruck.log, kolik objednávek bylo zmenšeno a kolik návěsů bylo vyměněno (také každých 5 minut)."
+"KIND_COMMERCIAL","Obchodní (obchody, restaurace)"
+"KIND_COMMERCIAL_DESC","Obchody a restaurace, i ty pod byty. Své zboží si vyzvedávají malými nákladními vozy.
+Výjimka: prodejci aut, protože vozidla přijíždějí jen na velkých nákladních vozech."
+"KIND_OFFICE","Kanceláře"
+"KIND_OFFICE_DESC","Kanceláře si vyzvedávají elektroniku ve velkých objednávkách velkým nákladním vozem. Když je zaškrtnuto, používají malé nákladní vozy a jezdí častěji. Týká se i stavebního materiálu pro kanceláře."
+"KIND_RESIDENTIAL","Obytné"
+"KIND_RESIDENTIAL_DESC","Obytné domy dostávají během stavby dřevo a beton. Když je zaškrtnuto, přivážejí je malé nákladní vozy."
+"KIND_INDUSTRY","Průmysl"
+"KIND_INDUSTRY_DESC","Továrny v průmyslových zónách, i z továrny do továrny. Jen málo zboží zde může přejít na malé nákladní vozy, například plasty a řezivo. Většina továrního zboží existuje jen na velkých nákladních vozech.
+
+Těžší hra: plasty a řezivo pak vozí dodávky, zhruba pětkrát víc jízd. Továrny mají menší zásoby a průmyslové ulice jsou rušnější."
+"KIND_WAREHOUSE","Sklad"
+"KIND_WAREHOUSE_DESC","Sklady v průmyslových zónách. Nákladní stanice, přístavy a vnější spojení si vždy ponechávají velké nákladní vozy."
+"KIND_EXTRACTOR","Těžba"
+"KIND_EXTRACTOR_DESC","Farmy, lesnictví, ruda a ropa. Rozdíl tu skoro nepoznáte: většina jejich zboží existuje jen na velkých nákladních vozech, nebo už jezdí bez návěsu."
+"KIND_SERVICE","Budovy služeb"
+"KIND_SERVICE_DESC","Městské budovy, které stavíte sami, například nemocnice, školy a pošty."
+"MAX_FRONT","Max. průčelí (políčka, 0 = bez omezení)"
+"MAX_FRONT_DESC","Jak široká je budova podél silnice? Stačí spočítat čtverečky (políčka).
+
+Příklad: nastavíte 3. Budovy s 1, 2 nebo 3 čtverečky dostávají malé nákladní vozy. Od 4 čtverečků mohou přijet i velké.
+0 = bez omezení. Všechny budovy tohoto druhu dostávají zásilky jen malými nákladními vozy a dodávkami. Velké nákladní vozy nepřijíždějí, kromě zboží, které existuje jen na velkých nákladních vozech."
+"MAX_DEPTH","Max. hloubka (políčka, 0 = bez omezení)"
+"MAX_DEPTH_DESC","Jak daleko sahá pozemek od silnice dozadu? Stačí spočítat čtverečky (políčka).
+
+Příklad: nastavíte 2. Pozemky s 1 nebo 2 čtverečky dostávají malé nákladní vozy. Od 3 čtverečků mohou přijet i velké.
+0 = na hloubce nezáleží.
+
+Tip: nechte 0, pokud má malý obchod za sebou velké parkoviště."
+"DUMP_ON_LOAD","Zapsat seznam nákladních vozů po načtení"
+"DUMP_ON_LOAD_DESC","Pokaždé, když se město dokončí načítat, zapíše do ModsData\NoBigTruck všechny doručovací vozy a kombinace nákladních vozů, ze kterých hra vybírá."
+"DUMP_NOW","Zapsat seznam nákladních vozů teď"
+"DUMP_NOW_DESC","Zapíše seznam nákladních vozů hned. Kombinace nákladních vozů jsou známé jen při načteném městě."
+"CENSUS_ENABLED","Počítat doručovací vozy"
+"CENSUS_ENABLED_DESC","Za běhu města počítá každý nový doručovací vůz podle zdroje, cíle a velikosti a každých 5 minut zapíše zásoby firem do souboru. Ve hře nic nemění."
+"WRITE_CENSUS","Zapsat sčítání nákladních vozů teď"
+"WRITE_CENSUS_DESC","Zapíše spočítané nákladní vozy do ModsData\NoBigTruck a začne počítat znovu."
+"MEASURE_PERF","Měřit výkon"
+"MEASURE_PERF_DESC","Měří, kolik času mod potřebuje na snímek. Výsledek se zapíše do NoBigTruck.log spolu se stavem pravidel, každých 5 minut nebo tlačítkem."

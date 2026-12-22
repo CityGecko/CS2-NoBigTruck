@@ -1,0 +1,73 @@
+"TAB_GENERAL","综合"
+"TAB_BUILDINGS","建筑"
+"TAB_SUPPORT","支持"
+"MOD_VERSION","模组版本"
+"MOD_VERSION_DESC","报告问题时请注明版本。"
+"TAB_HELP","使用方法"
+"HELP_1","1. 打开“建筑”选项卡，勾选不希望带挂车的大卡车前往的地方。商业、办公和住宅已默认勾选。"
+"HELP_2","2. 尺寸：沿街宽度不超过 2 格的商业、办公和住宅建筑由小卡车送货（临街宽度 2）。在复选框下方设置临街宽度或进深。0 = 不限：这一类的所有建筑。"
+"HELP_3","3. 更改对新的配送生效。已经在路上的卡车会跑完这一趟。"
+"HELP_4","4. 小卡车装得少，所以来得更勤。只有大卡车才运的货物（如钢材或车辆）仍由大卡车运送。"
+"HELP_5","5. 选项对你的所有城市生效，可以随时更改。"
+"GROUP_RESET","重置"
+"RESET_ALL","重置所有选项"
+"RESET_ALL_DESC","将本模组的所有选项恢复为刚安装时的状态。"
+"RESET_ALL_WARNING","要重置 No Big Truck evo 的所有选项吗？"
+"RESET_BUILDINGS","重置建筑选项"
+"RESET_BUILDINGS_DESC","将所有建筑类型的勾选和尺寸恢复为刚安装时的状态。其他选项保持不变。"
+"RESET_BUILDINGS_WARNING","要重置“建筑”选项卡中的所有勾选和尺寸吗？"
+"GROUP_LOG","日志文件"
+"OPEN_LOG","打开模组日志"
+"OPEN_LOG_DESC","打开 NoBigTruck.log。报告问题时请附上此文件。"
+"OPEN_GAME_LOG","打开游戏日志"
+"OPEN_GAME_LOG_DESC","打开 Player.log，即游戏本身的日志。"
+"GROUP_TEST","测试工具"
+"OPEN_FOLDER","打开文件所在文件夹"
+"OPEN_FOLDER_DESC","打开 ModsData\NoBigTruck。卡车列表和卡车统计保存在这里。"
+"GROUP_RULES","规则"
+"GROUP_KINDS","禁止半挂车往返于"
+"RULES_ENABLED","让半挂车远离"
+"RULES_ENABLED_DESC","总开关。带挂车的大卡车不会前往你在“建筑”选项卡中勾选的建筑。
+改由小卡车运送；因为装得少，所以来得更勤。
+部分货物（谷物、木材、钢材、车辆……）只有大卡车运送，这些仍由大卡车运来。"
+"LOG_STATUS","将规则状态写入日志"
+"LOG_STATUS_DESC","在 NoBigTruck.log 中写入有多少订单被缩小、有多少半挂车被替换（每 5 分钟也会自动写入）。"
+"KIND_COMMERCIAL","商业（商店、餐馆）"
+"KIND_COMMERCIAL_DESC","商店和餐馆，也包括住宅楼下的。它们用小卡车提货。
+例外：汽车经销商，因为车辆只由大卡车运送。"
+"KIND_OFFICE","办公"
+"KIND_OFFICE_DESC","办公楼用大卡车大批量提取电子产品。勾选后改用小卡车，往返更频繁。也包括办公楼的建筑材料。"
+"KIND_RESIDENTIAL","住宅"
+"KIND_RESIDENTIAL_DESC","住宅在建造期间会收到木材和混凝土。勾选后由小卡车运送。"
+"KIND_INDUSTRY","工业"
+"KIND_INDUSTRY_DESC","工业区的工厂，也包括工厂之间的运输。这里只有少数货物能改用小卡车，例如塑料和木材。大部分工厂货物只有大卡车运送。
+
+难度提高：塑料和木材将由厢式货车运送，车次约为原来的五倍。工厂库存减少，工业区道路更加繁忙。"
+"KIND_WAREHOUSE","仓库"
+"KIND_WAREHOUSE_DESC","工业区的仓库。货运站、港口和外部连接始终保留大卡车。"
+"KIND_EXTRACTOR","采集业"
+"KIND_EXTRACTOR_DESC","农场、林业、矿石和石油。这里几乎看不出区别：它们的大部分货物只有大卡车运送，或者本来就不带挂车。"
+"KIND_SERVICE","服务建筑"
+"KIND_SERVICE_DESC","你自己放置的城市建筑，例如医院、学校和邮局。"
+"MAX_FRONT","最大临街宽度（格，0 = 不限）"
+"MAX_FRONT_DESC","建筑沿街有多宽？数一数格子就行。
+
+例如：设为 3，则 1、2 或 3 格宽的建筑由小卡车送货；4 格及以上也可能来大卡车。
+0 = 不限。这一类的所有建筑只由小卡车和厢式货车送货。除了只有大卡车运送的货物，不会来大卡车。"
+"MAX_DEPTH","最大进深（格，0 = 不限）"
+"MAX_DEPTH_DESC","地块从街道往里有多深？数一数格子就行。
+
+例如：设为 2，则进深 1 或 2 格的地块由小卡车送货；3 格及以上也可能来大卡车。
+0 = 不限进深。
+
+提示：如果小商店后面有大停车场，请保持为 0。"
+"DUMP_ON_LOAD","载入后写入卡车列表"
+"DUMP_ON_LOAD_DESC","每次城市载入完成后，将所有送货卡车以及游戏可选的卡车组合写入 ModsData\NoBigTruck。"
+"DUMP_NOW","立即写入卡车列表"
+"DUMP_NOW_DESC","立即写入卡车列表。只有在城市已载入时才能得知卡车组合。"
+"CENSUS_ENABLED","统计送货卡车"
+"CENSUS_ENABLED_DESC","城市运行期间按出发地、目的地和大小统计每辆新的送货卡车，并每 5 分钟将企业库存写入文件。不会改变游戏中的任何内容。"
+"WRITE_CENSUS","立即写入卡车统计"
+"WRITE_CENSUS_DESC","将统计到的卡车写入 ModsData\NoBigTruck，并重新开始统计。"
+"MEASURE_PERF","测量性能"
+"MEASURE_PERF_DESC","测量模组每帧需要多少时间。结果会与规则状态一起写入 NoBigTruck.log，每 5 分钟一次或按按钮时写入。"

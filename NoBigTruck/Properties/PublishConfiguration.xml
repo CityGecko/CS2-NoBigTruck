@@ -1,0 +1,75 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="No Big Truck evo" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="Keeps big trucks with a trailer away from small shops, offices and homes" />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<!--LongDescription Value="This is a long description" /-->
+	<LongDescription>
+Big trucks with a trailer stay away from small shops, offices and homes. Small trucks bring the goods instead. You decide which kinds of buildings this applies to, and up to which size.
+
+How it works
+- Shops, offices and homes up to 2 squares wide along the road are set up right after installing. You do not have to do anything.
+- In the options, tab Buildings, tick where big trucks with a trailer should stay away: commercial, offices, residential, industry, warehouses, extractors, service buildings.
+- Other sizes? Set the frontage or depth below the checkbox. Example: frontage 3 means that buildings up to 3 squares wide along the road get small trucks. 0 = no limit: all buildings of this kind.
+- The rule covers both ends of a trip: trucks that drive to the building and trucks that belong to it.
+- Small trucks carry less, so they come more often. Companies order only what fits into a small truck and order again when they need more. No goods are lost.
+- Changes apply to new deliveries. Trucks that are already on the road finish their trip.
+
+Good to know
+- Some goods only exist on big trucks: grain, vegetables, wood, livestock, cotton, fish, minerals, metals, steel, machinery and vehicles. They still come with a big truck, for example vehicles for a car dealer.
+- Cargo stations, harbours and outside connections have no checkbox of their own. They send small trucks only when the other end of the trip is a building you ticked.
+- Industry, warehouses, extractors and service buildings are not ticked after installing, so they get small and big trucks as in the base game. Ticking industry makes the game harder: plastics and timber then come in delivery vans, about five times as many trips. Factories keep less in stock and the industrial streets get busier.
+
+Options
+- General: main switch and reset of all options.
+- How it works: a short help.
+- Buildings: a checkbox for each kind of building, each with a size limit, and a reset for this tab.
+- Support: log files and test tools. The test tools are off and change nothing in the game.
+
+FAQ
+- I still see a big truck at a shop. Most likely it carries goods that only exist on big trucks, or it was on the road before you changed the options. It may also just be passing by: the mod does not close roads.
+- Can I remove the mod? Yes, at any time. Nothing is saved in the city. New deliveries then work as in the base game.
+- Do the options belong to one city? No, they apply to all your cities.
+- Does it slow down the game? Hardly. In a large test the mod needed about 0.1 ms of 12 to 13 ms per frame.
+- Does it work with other mods? It uses no Harmony. Mods that change how companies order goods or choose their trucks may get in the way.
+- Languages: all languages of the game. Most translations were made with the help of AI, corrections are welcome.
+
+Same idea as No Big Truck by MacSergey and No Big Truck Revisited for the first game, written from scratch for Cities: Skylines II.
+Source code and bug reports: https://github.com/CityGecko/CS2-NoBigTruck
+License: GNU GPL v3 or later
+
+AI Disclaimer: With release of No Big Truck evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image was created with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/01-options.jpg" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog>
+1.0.0 - first release
+- Big trucks with a trailer stay away from the kinds of buildings you tick. Small trucks come instead, more often.
+- Seven kinds of buildings: commercial, offices and residential (on, up to 2 squares along the road), industry, warehouses, extractors and service buildings (off: small and big trucks as in the base game).
+- Size limit for each kind: frontage along the road and depth, in squares.
+- Covers both ends of a trip, construction material and transfers between warehouses.
+- Options page with a short help, reset buttons and test tools, all languages of the game.
+
+AI Disclaimer: With release of No Big Truck evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image was created with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+	</ChangeLog>
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
+	<ExternalLink Type="github" Url="https://github.com/CityGecko/CS2-NoBigTruck" />
+</Publish>

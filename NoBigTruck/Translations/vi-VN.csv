@@ -1,0 +1,73 @@
+"TAB_GENERAL","Chung"
+"TAB_BUILDINGS","Công trình"
+"TAB_SUPPORT","Hỗ trợ"
+"MOD_VERSION","Phiên bản mod"
+"MOD_VERSION_DESC","Hãy ghi rõ khi báo lỗi."
+"TAB_HELP","Cách sử dụng"
+"HELP_1","1. Mở thẻ Công trình và đánh dấu những nơi xe tải lớn có rơ-moóc không được đến. Cửa hàng, văn phòng và nhà ở đã được đánh dấu sẵn."
+"HELP_2","2. Kích thước: cửa hàng, văn phòng và nhà ở rộng tối đa 2 ô dọc theo đường nhận xe tải nhỏ (mặt tiền 2). Đặt bề ngang mặt tiền hoặc chiều sâu bên dưới ô đánh dấu. 0 = không giới hạn: mọi công trình thuộc loại này."
+"HELP_3","3. Thay đổi áp dụng cho các chuyến giao hàng mới. Xe tải đang trên đường sẽ hoàn thành chuyến của mình."
+"HELP_4","4. Xe tải nhỏ chở ít hơn nên đến thường xuyên hơn. Hàng chỉ có trên xe tải lớn, như thép hoặc phương tiện, vẫn đến bằng xe tải lớn."
+"HELP_5","5. Tùy chọn áp dụng cho mọi thành phố của bạn. Bạn có thể đổi bất cứ lúc nào."
+"GROUP_RESET","Đặt lại"
+"RESET_ALL","Đặt lại mọi tùy chọn"
+"RESET_ALL_DESC","Đưa mọi tùy chọn của mod này về như sau khi cài đặt."
+"RESET_ALL_WARNING","Đặt lại mọi tùy chọn của No Big Truck evo?"
+"RESET_BUILDINGS","Đặt lại công trình"
+"RESET_BUILDINGS_DESC","Đưa các ô đánh dấu và kích thước của mọi loại công trình về như sau khi cài đặt. Các tùy chọn khác giữ nguyên."
+"RESET_BUILDINGS_WARNING","Đặt lại mọi ô đánh dấu và kích thước trong thẻ Công trình?"
+"GROUP_LOG","Tệp nhật ký"
+"OPEN_LOG","Mở nhật ký mod"
+"OPEN_LOG_DESC","Mở NoBigTruck.log. Hãy đính kèm tệp này khi báo lỗi."
+"OPEN_GAME_LOG","Mở nhật ký trò chơi"
+"OPEN_GAME_LOG_DESC","Mở Player.log, nhật ký của chính trò chơi."
+"GROUP_TEST","Công cụ kiểm thử"
+"OPEN_FOLDER","Mở thư mục chứa tệp"
+"OPEN_FOLDER_DESC","Mở ModsData\NoBigTruck. Danh sách xe tải và số liệu đếm xe tải được lưu ở đó."
+"GROUP_RULES","Quy tắc"
+"GROUP_KINDS","Không có xe đầu kéo đến hoặc đi từ"
+"RULES_ENABLED","Giữ xe đầu kéo tránh xa"
+"RULES_ENABLED_DESC","Công tắc chính. Xe tải lớn có rơ-moóc không đến các công trình bạn đánh dấu trong thẻ Công trình.
+Thay vào đó là xe tải nhỏ, đến thường xuyên hơn vì chở được ít hơn.
+Một số hàng (ngũ cốc, gỗ, thép, phương tiện ...) chỉ có trên xe tải lớn. Những hàng đó vẫn đến bằng xe tải lớn."
+"LOG_STATUS","Ghi trạng thái quy tắc vào nhật ký"
+"LOG_STATUS_DESC","Ghi vào NoBigTruck.log số đơn hàng đã được thu nhỏ và số xe đầu kéo đã được thay (cũng ghi mỗi 5 phút)."
+"KIND_COMMERCIAL","Thương mại (cửa hàng, nhà hàng)"
+"KIND_COMMERCIAL_DESC","Cửa hàng và nhà hàng, kể cả những nơi bên dưới căn hộ. Họ lấy hàng bằng xe tải nhỏ.
+Ngoại lệ: đại lý ô tô, vì phương tiện chỉ đến trên xe tải lớn."
+"KIND_OFFICE","Văn phòng"
+"KIND_OFFICE_DESC","Văn phòng lấy đồ điện tử theo đơn lớn bằng xe tải lớn. Nếu được đánh dấu, họ dùng xe tải nhỏ và đi lại thường xuyên hơn. Bao gồm cả vật liệu xây dựng cho văn phòng."
+"KIND_RESIDENTIAL","Nhà ở"
+"KIND_RESIDENTIAL_DESC","Nhà ở nhận gỗ và bê tông trong khi xây dựng. Nếu được đánh dấu, xe tải nhỏ sẽ chở đến."
+"KIND_INDUSTRY","Công nghiệp"
+"KIND_INDUSTRY_DESC","Nhà máy trong khu công nghiệp, kể cả giữa các nhà máy với nhau. Ở đây chỉ vài loại hàng có thể chuyển sang xe tải nhỏ, như nhựa và gỗ xẻ. Phần lớn hàng nhà máy chỉ có trên xe tải lớn.
+
+Khó chơi hơn: nhựa và gỗ xẻ khi đó đến bằng xe van, số chuyến gấp khoảng năm lần. Nhà máy giữ ít hàng tồn hơn và đường khu công nghiệp đông hơn."
+"KIND_WAREHOUSE","Kho hàng"
+"KIND_WAREHOUSE_DESC","Kho hàng trong khu công nghiệp. Ga hàng hóa, cảng và kết nối bên ngoài luôn giữ xe tải lớn."
+"KIND_EXTRACTOR","Khai thác"
+"KIND_EXTRACTOR_DESC","Trang trại, lâm nghiệp, quặng và dầu. Ở đây bạn hầu như không thấy khác biệt: phần lớn hàng của họ chỉ có trên xe tải lớn hoặc vốn đã đi không có rơ-moóc."
+"KIND_SERVICE","Công trình dịch vụ"
+"KIND_SERVICE_DESC","Công trình thành phố do bạn tự đặt, như bệnh viện, trường học và bưu điện."
+"MAX_FRONT","Mặt tiền tối đa (ô, 0 = không giới hạn)"
+"MAX_FRONT_DESC","Công trình rộng bao nhiêu dọc theo đường? Chỉ cần đếm số ô.
+
+Ví dụ: bạn đặt 3. Công trình rộng 1, 2 hoặc 3 ô nhận xe tải nhỏ. Từ 4 ô trở lên, xe tải lớn cũng có thể đến.
+0 = không giới hạn. Mọi công trình thuộc loại này chỉ nhận hàng bằng xe tải nhỏ và xe van. Không có xe tải lớn, trừ hàng hóa chỉ có trên xe tải lớn."
+"MAX_DEPTH","Chiều sâu tối đa (ô, 0 = không giới hạn)"
+"MAX_DEPTH_DESC","Lô đất kéo dài vào trong từ đường bao xa? Chỉ cần đếm số ô.
+
+Ví dụ: bạn đặt 2. Lô sâu 1 hoặc 2 ô nhận xe tải nhỏ. Từ 3 ô trở lên, xe tải lớn cũng có thể đến.
+0 = không quan tâm chiều sâu.
+
+Mẹo: để 0 nếu một cửa hàng nhỏ có bãi đỗ xe lớn phía sau."
+"DUMP_ON_LOAD","Ghi danh sách xe tải sau khi tải"
+"DUMP_ON_LOAD_DESC","Mỗi khi một thành phố tải xong, ghi mọi xe tải giao hàng và các tổ hợp xe tải mà trò chơi chọn ra vào ModsData\NoBigTruck."
+"DUMP_NOW","Ghi danh sách xe tải ngay"
+"DUMP_NOW_DESC","Ghi danh sách xe tải ngay lập tức. Chỉ biết được các tổ hợp xe tải khi đang tải một thành phố."
+"CENSUS_ENABLED","Đếm xe tải giao hàng"
+"CENSUS_ENABLED_DESC","Khi thành phố đang chạy, đếm từng xe tải giao hàng mới theo nơi đi, nơi đến và kích thước, và ghi hàng tồn của các công ty vào tệp mỗi 5 phút. Không thay đổi gì trong trò chơi."
+"WRITE_CENSUS","Ghi số liệu đếm xe tải ngay"
+"WRITE_CENSUS_DESC","Ghi các xe tải đã đếm vào ModsData\NoBigTruck và bắt đầu đếm lại."
+"MEASURE_PERF","Đo hiệu năng"
+"MEASURE_PERF_DESC","Đo thời gian mod cần cho mỗi khung hình. Kết quả được ghi vào NoBigTruck.log cùng trạng thái quy tắc, mỗi 5 phút hoặc khi bấm nút."

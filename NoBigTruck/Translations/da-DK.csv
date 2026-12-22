@@ -1,0 +1,73 @@
+"TAB_GENERAL","Generelt"
+"TAB_BUILDINGS","Bygninger"
+"TAB_SUPPORT","Support"
+"MOD_VERSION","Mod-version"
+"MOD_VERSION_DESC","Angiv den, når du melder et problem."
+"TAB_HELP","Sådan virker det"
+"HELP_1","1. Åbn fanen Bygninger, og sæt flueben, hvor store lastbiler med trailer skal holde sig væk. Butikker, kontorer og boliger har allerede flueben."
+"HELP_2","2. Størrelse: butikker, kontorer og boliger op til 2 felter langs vejen får små lastbiler (facade 2). Indstil facade eller dybde under afkrydsningsfeltet. 0 = ingen grænse: alle bygninger af denne slags."
+"HELP_3","3. Ændringen gælder nye leverancer. Lastbiler, der allerede er på vej, gør deres tur færdig."
+"HELP_4","4. Små lastbiler kører mindre, så de kommer oftere. Varer, der kun findes på store lastbiler, f.eks. stål eller køretøjer, kommer stadig med en stor lastbil."
+"HELP_5","5. Indstillingerne gælder for alle dine byer. Du kan ændre dem når som helst."
+"GROUP_RESET","Nulstil"
+"RESET_ALL","Nulstil alle indstillinger"
+"RESET_ALL_DESC","Sætter alle indstillinger for denne mod tilbage til, som de var efter installationen."
+"RESET_ALL_WARNING","Nulstil alle indstillinger for No Big Truck evo?"
+"RESET_BUILDINGS","Nulstil bygninger"
+"RESET_BUILDINGS_DESC","Sætter flueben og størrelser for alle slags bygninger tilbage til, som de var efter installationen. Alle andre indstillinger forbliver uændrede."
+"RESET_BUILDINGS_WARNING","Nulstil alle flueben og størrelser under fanen Bygninger?"
+"GROUP_LOG","Logfiler"
+"OPEN_LOG","Åbn mod-log"
+"OPEN_LOG_DESC","Åbner NoBigTruck.log. Vedhæft denne fil, når du melder et problem."
+"OPEN_GAME_LOG","Åbn spillets log"
+"OPEN_GAME_LOG_DESC","Åbner Player.log, selve spillets log."
+"GROUP_TEST","Testværktøjer"
+"OPEN_FOLDER","Åbn mappe med filerne"
+"OPEN_FOLDER_DESC","Åbner ModsData\NoBigTruck. Lastbillisten og lastbiltællingen gemmes der."
+"GROUP_RULES","Regler"
+"GROUP_KINDS","Ingen sættevogne til eller fra"
+"RULES_ENABLED","Hold sættevogne væk"
+"RULES_ENABLED_DESC","Hovedafbryder. Store lastbiler med trailer kører ikke til de bygninger, du sætter flueben ved under fanen Bygninger.
+I stedet kommer små lastbiler, og oftere, fordi der er plads til mindre.
+Nogle varer (korn, træ, stål, køretøjer ...) findes kun på store lastbiler. De kommer stadig med en stor lastbil."
+"LOG_STATUS","Skriv regelstatus til log"
+"LOG_STATUS_DESC","Skriver til NoBigTruck.log, hvor mange ordrer der blev gjort mindre, og hvor mange sættevogne der blev skiftet (også hvert 5. minut)."
+"KIND_COMMERCIAL","Handel (butikker, restauranter)"
+"KIND_COMMERCIAL_DESC","Butikker og restauranter, også dem under lejligheder. De henter deres varer med små lastbiler.
+Undtagelse: bilforhandlere, fordi køretøjer kun kommer på store lastbiler."
+"KIND_OFFICE","Kontorer"
+"KIND_OFFICE_DESC","Kontorer henter elektronik, store ordrer med en stor lastbil. Med flueben bruger de små lastbiler og kører oftere. Gælder også byggematerialer til kontorer."
+"KIND_RESIDENTIAL","Boliger"
+"KIND_RESIDENTIAL_DESC","Boliger får træ og beton, mens de bygges. Med flueben bringer små lastbiler det."
+"KIND_INDUSTRY","Industri"
+"KIND_INDUSTRY_DESC","Fabrikker i industrizoner, også fra fabrik til fabrik. Kun få varer kan skifte til små lastbiler her, f.eks. plastik og træ. De fleste fabriksvarer findes kun på store lastbiler.
+
+Sværere at spille: plastik og træ kommer så i varevogne, cirka fem gange så mange ture. Fabrikkerne har mindre på lager, og industrigaderne bliver mere travle."
+"KIND_WAREHOUSE","Lager"
+"KIND_WAREHOUSE_DESC","Lagre i industrizoner. Godsstationer, havne og udvendige forbindelser beholder altid deres store lastbiler."
+"KIND_EXTRACTOR","Udvinding"
+"KIND_EXTRACTOR_DESC","Landbrug, skovbrug, malm og olie. Her mærker du næppe nogen forskel: de fleste af deres varer findes kun på store lastbiler eller kommer allerede uden trailer."
+"KIND_SERVICE","Servicebygninger"
+"KIND_SERVICE_DESC","Bybygninger, du selv placerer, f.eks. hospitaler, skoler og posthuse."
+"MAX_FRONT","Maks. facade (felter, 0 = ingen grænse)"
+"MAX_FRONT_DESC","Hvor bred er bygningen langs vejen? Tæl bare felterne.
+
+Eksempel: du indstiller 3. Bygninger med 1, 2 eller 3 felter får små lastbiler. Fra 4 felter kan der også komme store lastbiler.
+0 = ingen grænse. Alle bygninger af denne slags får kun leveringer med små lastbiler og varevogne. Der kommer ingen store lastbiler, undtagen med varer, der kun findes på store lastbiler."
+"MAX_DEPTH","Maks. dybde (felter, 0 = ingen grænse)"
+"MAX_DEPTH_DESC","Hvor langt går grunden tilbage fra vejen? Tæl bare felterne.
+
+Eksempel: du indstiller 2. Grunde med 1 eller 2 felter får små lastbiler. Fra 3 felter kan der også komme store lastbiler.
+0 = dybden er ligegyldig.
+
+Tip: lad den stå på 0, hvis en lille butik har en stor parkeringsplads bagved."
+"DUMP_ON_LOAD","Skriv lastbilliste efter indlæsning"
+"DUMP_ON_LOAD_DESC","Skriver hver gang en by er færdig med at indlæse alle varebiler og de lastbilkombinationer, spillet vælger imellem, til ModsData\NoBigTruck."
+"DUMP_NOW","Skriv lastbilliste nu"
+"DUMP_NOW_DESC","Skriver lastbillisten med det samme. Lastbilkombinationerne kendes kun, mens en by er indlæst."
+"CENSUS_ENABLED","Tæl varebiler"
+"CENSUS_ENABLED_DESC","Tæller hver ny varebil efter afsender, modtager og størrelse, mens byen kører, og skriver virksomhedernes lager til en fil hvert 5. minut. Ændrer intet i spillet."
+"WRITE_CENSUS","Skriv lastbiltælling nu"
+"WRITE_CENSUS_DESC","Skriver de talte lastbiler til ModsData\NoBigTruck og begynder at tælle forfra."
+"MEASURE_PERF","Mål ydeevne"
+"MEASURE_PERF_DESC","Måler, hvor meget tid moden bruger pr. billede. Resultatet skrives til NoBigTruck.log sammen med regelstatus, hvert 5. minut eller med knappen."

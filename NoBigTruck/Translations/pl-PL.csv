@@ -1,0 +1,73 @@
+"TAB_GENERAL","Ogólne"
+"TAB_BUILDINGS","Budynki"
+"TAB_SUPPORT","Pomoc techniczna"
+"MOD_VERSION","Wersja moda"
+"MOD_VERSION_DESC","Podaj ją, gdy zgłaszasz problem."
+"TAB_HELP","Jak to działa"
+"HELP_1","1. Otwórz kartę Budynki i zaznacz, gdzie nie mają przyjeżdżać duże ciężarówki z naczepą. Sklepy, biura i domy są już zaznaczone."
+"HELP_2","2. Rozmiar: sklepy, biura i domy do 2 kratek wzdłuż ulicy dostają małe ciężarówki (front 2). Ustaw front lub głębokość pod polem wyboru. 0 = bez limitu: wszystkie budynki tego rodzaju."
+"HELP_3","3. Zmiana dotyczy nowych dostaw. Ciężarówki, które są już w drodze, kończą swój kurs."
+"HELP_4","4. Małe ciężarówki wiozą mniej, więc przyjeżdżają częściej. Towary, które istnieją tylko na dużych ciężarówkach, np. stal lub pojazdy, nadal przyjeżdżają dużą ciężarówką."
+"HELP_5","5. Opcje obowiązują we wszystkich twoich miastach. Możesz je zmienić w każdej chwili."
+"GROUP_RESET","Resetowanie"
+"RESET_ALL","Resetuj wszystkie opcje"
+"RESET_ALL_DESC","Przywraca wszystkie opcje tego moda do stanu po instalacji."
+"RESET_ALL_WARNING","Zresetować wszystkie opcje No Big Truck evo?"
+"RESET_BUILDINGS","Resetuj budynki"
+"RESET_BUILDINGS_DESC","Przywraca pola wyboru i rozmiary wszystkich rodzajów budynków do stanu po instalacji. Pozostałe opcje się nie zmieniają."
+"RESET_BUILDINGS_WARNING","Zresetować wszystkie pola wyboru i rozmiary na karcie Budynki?"
+"GROUP_LOG","Pliki dziennika"
+"OPEN_LOG","Otwórz dziennik moda"
+"OPEN_LOG_DESC","Otwiera NoBigTruck.log. Dołącz ten plik, gdy zgłaszasz problem."
+"OPEN_GAME_LOG","Otwórz dziennik gry"
+"OPEN_GAME_LOG_DESC","Otwiera Player.log, dziennik samej gry."
+"GROUP_TEST","Narzędzia testowe"
+"OPEN_FOLDER","Otwórz folder z plikami"
+"OPEN_FOLDER_DESC","Otwiera ModsData\NoBigTruck. Tam zapisywane są lista ciężarówek i liczenie ciężarówek."
+"GROUP_RULES","Reguły"
+"GROUP_KINDS","Bez naczep do lub z"
+"RULES_ENABLED","Trzymaj naczepy z daleka"
+"RULES_ENABLED_DESC","Główny przełącznik. Duże ciężarówki z naczepą nie jeżdżą do budynków zaznaczonych na karcie Budynki.
+Zamiast nich przyjeżdżają małe ciężarówki, i to częściej, bo mieści się w nich mniej.
+Niektóre towary (zboże, drewno, stal, pojazdy ...) istnieją tylko na dużych ciężarówkach. Te nadal przyjeżdżają dużą ciężarówką."
+"LOG_STATUS","Zapisz stan reguł w dzienniku"
+"LOG_STATUS_DESC","Zapisuje w NoBigTruck.log, ile zamówień zmniejszono i ile naczep zamieniono (także co 5 minut)."
+"KIND_COMMERCIAL","Handel (sklepy, restauracje)"
+"KIND_COMMERCIAL_DESC","Sklepy i restauracje, także te pod mieszkaniami. Odbierają towary małymi ciężarówkami.
+Wyjątek: salony samochodowe, bo pojazdy przyjeżdżają tylko na dużych ciężarówkach."
+"KIND_OFFICE","Biura"
+"KIND_OFFICE_DESC","Biura odbierają elektronikę, duże zamówienia dużą ciężarówką. Gdy zaznaczone, używają małych ciężarówek i jeżdżą częściej. Obejmuje też materiały budowlane dla biur."
+"KIND_RESIDENTIAL","Mieszkalne"
+"KIND_RESIDENTIAL_DESC","Domy w budowie dostają drewno i beton. Gdy zaznaczone, przywożą je małe ciężarówki."
+"KIND_INDUSTRY","Przemysł"
+"KIND_INDUSTRY_DESC","Fabryki w strefach przemysłowych, także między fabrykami. Tu tylko kilka towarów może przejść na małe ciężarówki, np. plastik i drewno. Większość towarów fabrycznych istnieje tylko na dużych ciężarówkach.
+
+Trudniejsza gra: plastik i drewno przyjeżdżają wtedy dostawczakami, około pięć razy więcej kursów. Fabryki mają mniejsze zapasy, a ulice przemysłowe są bardziej zatłoczone."
+"KIND_WAREHOUSE","Magazyn"
+"KIND_WAREHOUSE_DESC","Magazyny w strefach przemysłowych. Stacje towarowe, porty i połączenia zewnętrzne zawsze zachowują duże ciężarówki."
+"KIND_EXTRACTOR","Wydobycie"
+"KIND_EXTRACTOR_DESC","Farmy, leśnictwo, ruda i ropa. Tu prawie nie zauważysz różnicy: większość ich towarów istnieje tylko na dużych ciężarówkach albo już przyjeżdża bez naczepy."
+"KIND_SERVICE","Budynki usług miejskich"
+"KIND_SERVICE_DESC","Budynki miejskie, które stawiasz sam, np. szpitale, szkoły i urzędy pocztowe."
+"MAX_FRONT","Maks. front (pola, 0 = bez limitu)"
+"MAX_FRONT_DESC","Jak szeroki jest budynek wzdłuż ulicy? Po prostu policz kratki (pola).
+
+Przykład: ustawiasz 3. Budynki z 1, 2 lub 3 kratkami dostają małe ciężarówki. Od 4 kratek mogą przyjeżdżać też duże ciężarówki.
+0 = bez limitu. Wszystkie budynki tego rodzaju dostają dostawy tylko małymi ciężarówkami i dostawczakami. Duże ciężarówki nie przyjeżdżają, z wyjątkiem towarów, które istnieją tylko na dużych ciężarówkach."
+"MAX_DEPTH","Maks. głębokość (pola, 0 = bez limitu)"
+"MAX_DEPTH_DESC","Jak daleko działka sięga od ulicy w głąb? Po prostu policz kratki (pola).
+
+Przykład: ustawiasz 2. Działki z 1 lub 2 kratkami dostają małe ciężarówki. Od 3 kratek mogą przyjeżdżać też duże ciężarówki.
+0 = głębokość nie ma znaczenia.
+
+Wskazówka: zostaw 0, jeśli mały sklep ma za sobą duży parking."
+"DUMP_ON_LOAD","Zapisz listę ciężarówek po wczytaniu"
+"DUMP_ON_LOAD_DESC","Za każdym razem, gdy miasto się wczyta, zapisuje w ModsData\NoBigTruck wszystkie ciężarówki dostawcze i zestawy ciężarówek, spośród których wybiera gra."
+"DUMP_NOW","Zapisz listę ciężarówek teraz"
+"DUMP_NOW_DESC","Zapisuje listę ciężarówek od razu. Zestawy ciężarówek są znane tylko wtedy, gdy miasto jest wczytane."
+"CENSUS_ENABLED","Licz ciężarówki dostawcze"
+"CENSUS_ENABLED_DESC","Liczy każdą nową ciężarówkę dostawczą według źródła, celu i rozmiaru, gdy miasto działa, i co 5 minut zapisuje zapasy firm do pliku. Niczego nie zmienia w grze."
+"WRITE_CENSUS","Zapisz liczenie ciężarówek teraz"
+"WRITE_CENSUS_DESC","Zapisuje policzone ciężarówki w ModsData\NoBigTruck i zaczyna liczyć od nowa."
+"MEASURE_PERF","Mierz wydajność"
+"MEASURE_PERF_DESC","Mierzy, ile czasu mod potrzebuje na klatkę. Wynik trafia do NoBigTruck.log razem ze stanem reguł, co 5 minut lub po kliknięciu przycisku."

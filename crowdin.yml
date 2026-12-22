@@ -1,0 +1,18 @@
+# Crowdin configuration for No Big Truck evo (Cities: Skylines II).
+# Shares the Crowdin project of No Big Truck Revisited (Cities: Skylines): same file format, and texts
+# with the same English wording get the existing translations from Crowdin's translation memory.
+# Source: English texts in NoBigTruck/Translations/en-EN.csv ("KEY","text","context" per line).
+# Translations: one file per language, same format, named by the Crowdin locale code (de-DE.csv, zh-CN.csv, ...).
+# The mod maps them to the game's languages at runtime (zh-CN -> zh-HANS, zh-TW -> zh-HANT, pt-PT -> pt-BR ...).
+files:
+  - source: /NoBigTruck/Translations/en-EN.csv
+    translation: /NoBigTruck/Translations/%locale%.csv
+    # Shown in Crowdin as its own file next to the Cities: Skylines file of No Big Truck Revisited.
+    dest: /CS2 - No Big Truck evo/en-EN.csv
+    # Column 1 = key, column 2 = text: the English text in en-EN.csv, the translation in the language files.
+    # Column 3 (en-EN.csv only) = context for translators; the mod ignores it in the game.
+    scheme: "identifier,source_or_translation,context"
+    first_line_contains_header: false
+    # Untranslated texts are left out, so the mod falls back to English for them.
+    skip_untranslated_strings: true
+    update_option: update_as_unapproved

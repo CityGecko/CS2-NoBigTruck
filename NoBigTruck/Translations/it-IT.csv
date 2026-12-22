@@ -1,0 +1,73 @@
+"TAB_GENERAL","Generale"
+"TAB_BUILDINGS","Edifici"
+"TAB_SUPPORT","Supporto"
+"MOD_VERSION","Versione della mod"
+"MOD_VERSION_DESC","Indicala quando segnali un problema."
+"TAB_HELP","Come si usa"
+"HELP_1","1. Apri la scheda Edifici e spunta dove i camion grandi con rimorchio non devono arrivare. Negozi, uffici e abitazioni sono già spuntati."
+"HELP_2","2. Dimensione: negozi, uffici e abitazioni fino a 2 quadretti lungo la strada ricevono camion piccoli (facciata 2). Imposta la facciata o la profondità sotto la casella. 0 = nessun limite: tutti gli edifici di questo tipo."
+"HELP_3","3. La modifica vale per le nuove consegne. I camion già in viaggio finiscono il loro tragitto."
+"HELP_4","4. I camion piccoli portano meno, quindi vengono più spesso. Le merci che esistono solo su camion grandi, come l'acciaio o i veicoli, arrivano ancora con un camion grande."
+"HELP_5","5. Le opzioni valgono per tutte le tue città. Puoi cambiarle in qualsiasi momento."
+"GROUP_RESET","Ripristina"
+"RESET_ALL","Ripristina tutte le opzioni"
+"RESET_ALL_DESC","Riporta tutte le opzioni di questa mod a come erano dopo l'installazione."
+"RESET_ALL_WARNING","Ripristinare tutte le opzioni di No Big Truck evo?"
+"RESET_BUILDINGS","Ripristina edifici"
+"RESET_BUILDINGS_DESC","Riporta le caselle e le dimensioni di tutti i tipi di edificio a come erano dopo l'installazione. Le altre opzioni non cambiano."
+"RESET_BUILDINGS_WARNING","Ripristinare tutte le caselle e le dimensioni della scheda Edifici?"
+"GROUP_LOG","File di log"
+"OPEN_LOG","Apri il log della mod"
+"OPEN_LOG_DESC","Apre NoBigTruck.log. Allega questo file quando segnali un problema."
+"OPEN_GAME_LOG","Apri il log del gioco"
+"OPEN_GAME_LOG_DESC","Apre Player.log, il log del gioco stesso."
+"GROUP_TEST","Strumenti di test"
+"OPEN_FOLDER","Apri la cartella dei file"
+"OPEN_FOLDER_DESC","Apre ModsData\NoBigTruck. Lì vengono salvati l'elenco dei camion e il conteggio dei camion."
+"GROUP_RULES","Regole"
+"GROUP_KINDS","Niente semirimorchi verso o da"
+"RULES_ENABLED","Tieni lontani i semirimorchi"
+"RULES_ENABLED_DESC","Interruttore principale. I camion grandi con rimorchio non vanno agli edifici che spunti nella scheda Edifici.
+Al loro posto vengono camion piccoli, e più spesso, perché ci sta meno.
+Alcune merci (cereali, legname, acciaio, veicoli ...) esistono solo su camion grandi. Queste arrivano ancora con un camion grande."
+"LOG_STATUS","Scrivi lo stato delle regole nel log"
+"LOG_STATUS_DESC","Scrive in NoBigTruck.log quanti ordini sono stati ridotti e quanti semirimorchi sono stati sostituiti (anche ogni 5 minuti)."
+"KIND_COMMERCIAL","Commerciale (negozi, ristoranti)"
+"KIND_COMMERCIAL_DESC","Negozi e ristoranti, anche quelli sotto le abitazioni. Ritirano le loro merci con camion piccoli.
+Eccezione: concessionari d'auto, perché i veicoli arrivano solo su camion grandi."
+"KIND_OFFICE","Uffici"
+"KIND_OFFICE_DESC","Gli uffici ritirano elettronica, grandi ordini con un camion grande. Se spuntato, usano camion piccoli e viaggiano più spesso. Comprende anche il materiale da costruzione per gli uffici."
+"KIND_RESIDENTIAL","Residenziale"
+"KIND_RESIDENTIAL_DESC","Le abitazioni ricevono legname e cemento mentre vengono costruite. Se spuntato, lo portano camion piccoli."
+"KIND_INDUSTRY","Industria"
+"KIND_INDUSTRY_DESC","Fabbriche nelle zone industriali, anche da fabbrica a fabbrica. Qui solo poche merci possono passare ai camion piccoli, come plastica e legname. La maggior parte delle merci di fabbrica esiste solo su camion grandi.
+
+Più difficile: plastica e legname arrivano allora con furgoni, circa cinque volte più viaggi. Le fabbriche tengono meno scorte e le strade industriali sono più trafficate."
+"KIND_WAREHOUSE","Magazzino"
+"KIND_WAREHOUSE_DESC","Magazzini nelle zone industriali. Stazioni merci, porti e collegamenti esterni mantengono sempre i loro camion grandi."
+"KIND_EXTRACTOR","Estrattori"
+"KIND_EXTRACTOR_DESC","Fattorie, silvicoltura, minerali e petrolio. Qui noterai poca differenza: la maggior parte delle loro merci esiste solo su camion grandi o arriva già senza rimorchio."
+"KIND_SERVICE","Edifici di servizio"
+"KIND_SERVICE_DESC","Edifici cittadini che piazzi tu stesso, come ospedali, scuole e uffici postali."
+"MAX_FRONT","Facciata max. (celle, 0 = nessun limite)"
+"MAX_FRONT_DESC","Quanto è largo l'edificio lungo la strada? Conta semplicemente i quadretti (celle).
+
+Esempio: imposti 3. Gli edifici con 1, 2 o 3 quadretti ricevono camion piccoli. Da 4 quadretti in su possono venire anche camion grandi.
+0 = nessun limite. Tutti gli edifici di questo tipo ricevono le consegne solo con camion piccoli e furgoni. Non arrivano camion grandi, tranne che con merci che esistono solo su camion grandi."
+"MAX_DEPTH","Profondità max. (celle, 0 = nessun limite)"
+"MAX_DEPTH_DESC","Quanto si estende il lotto dalla strada verso l'interno? Conta semplicemente i quadretti (celle).
+
+Esempio: imposti 2. I lotti con 1 o 2 quadretti ricevono camion piccoli. Da 3 quadretti in su possono venire anche camion grandi.
+0 = la profondità non conta.
+
+Consiglio: lascia 0 se un piccolo negozio ha un grande parcheggio dietro."
+"DUMP_ON_LOAD","Scrivi l'elenco dei camion dopo il caricamento"
+"DUMP_ON_LOAD_DESC","Ogni volta che una città ha finito di caricarsi, scrive in ModsData\NoBigTruck tutti i camion di consegna e le combinazioni di camion tra cui sceglie il gioco."
+"DUMP_NOW","Scrivi l'elenco dei camion ora"
+"DUMP_NOW_DESC","Scrive subito l'elenco dei camion. Le combinazioni di camion sono note solo mentre una città è caricata."
+"CENSUS_ENABLED","Conta i camion di consegna"
+"CENSUS_ENABLED_DESC","Conta ogni nuovo camion di consegna per origine, destinazione e dimensione mentre la città è in funzione, e scrive le scorte delle aziende in un file ogni 5 minuti. Non cambia nulla nel gioco."
+"WRITE_CENSUS","Scrivi il conteggio dei camion ora"
+"WRITE_CENSUS_DESC","Scrive i camion contati in ModsData\NoBigTruck e ricomincia a contare."
+"MEASURE_PERF","Misura le prestazioni"
+"MEASURE_PERF_DESC","Misura quanto tempo serve alla mod per fotogramma. Il risultato viene scritto in NoBigTruck.log con lo stato delle regole, ogni 5 minuti o con il pulsante."

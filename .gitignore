@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+Library/
+
+# Intermediate pictures, kept locally only
+Artwork/NBTnew.png
+Artwork/NBT-new2.png
+Artwork/NBT_neu.png

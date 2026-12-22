@@ -1,0 +1,73 @@
+"TAB_GENERAL","General","Name of the first tab on the mod's options page in Cities: Skylines II."
+"TAB_BUILDINGS","Buildings","Name of the third tab on the options page: which building kinds get small trucks only."
+"TAB_SUPPORT","Support","Name of the fourth tab on the options page, with help for bug reports (log files, test tools)."
+"MOD_VERSION","Mod version","Label on the options page, the number stands next to it."
+"MOD_VERSION_DESC","Please mention it when you report a problem.","Tooltip of MOD_VERSION."
+"TAB_HELP","How it works","Name of the second tab on the options page, with a short help. Keep short."
+"HELP_1","1. Open the tab Buildings and tick where big trucks with a trailer should stay away. Shops, offices and homes are ticked already.","Help, one paragraph per text. Buildings = TAB_BUILDINGS."
+"HELP_2","2. Size: shops, offices and homes up to 2 squares along the road get small trucks (frontage 2). Set the frontage or depth below the checkbox. 0 = no limit: all buildings of this kind.","Help."
+"HELP_3","3. The change applies to new deliveries. Trucks that are already on the road finish their trip.","Help."
+"HELP_4","4. Small trucks carry less, so they come more often. Goods that only exist on big trucks, such as steel or vehicles, still come with a big truck.","Help."
+"HELP_5","5. The options apply to all your cities. You can change them at any time.","Help."
+"GROUP_RESET","Reset","Heading of the reset button."
+"RESET_ALL","Reset all options","Button."
+"RESET_ALL_DESC","Sets all options of this mod back to how they were after installing.","Tooltip of RESET_ALL."
+"RESET_ALL_WARNING","Reset all options of No Big Truck evo?","Confirmation question of RESET_ALL. Keep the mod name."
+"RESET_BUILDINGS","Reset buildings","Button at the end of the tab Buildings (TAB_BUILDINGS). Resets only the options of this tab."
+"RESET_BUILDINGS_DESC","Sets the checkboxes and sizes of all building kinds back to how they were after installing. All other options stay as they are.","Tooltip of RESET_BUILDINGS."
+"RESET_BUILDINGS_WARNING","Reset all checkboxes and sizes in the tab Buildings?","Confirmation question of RESET_BUILDINGS. Buildings = TAB_BUILDINGS."
+"GROUP_LOG","Log files","Heading on the support tab."
+"OPEN_LOG","Open mod log","Button."
+"OPEN_LOG_DESC","Opens NoBigTruck.log. Please attach this file when you report a problem.","Tooltip of OPEN_LOG. Keep the file name NoBigTruck.log."
+"OPEN_GAME_LOG","Open game log","Button."
+"OPEN_GAME_LOG_DESC","Opens Player.log, the log of the game itself.","Tooltip of OPEN_GAME_LOG. Keep the file name Player.log."
+"GROUP_TEST","Test tools","Heading on the support tab. Tools for finding problems, not needed by normal players."
+"OPEN_FOLDER","Open folder with the files","Button: opens the folder with the files of the test tools."
+"OPEN_FOLDER_DESC","Opens ModsData\NoBigTruck. The truck list and the truck count are saved there.","Tooltip of OPEN_FOLDER. Keep the folder name ModsData\NoBigTruck."
+"GROUP_RULES","Rules","Heading of the rule section on the options page. Same text as in No Big Truck Revisited for Cities: Skylines."
+"GROUP_KINDS","No semi-trailers to or from","Heading above the checkboxes with building kinds. A delivery is covered if the truck comes FROM or goes TO a ticked building kind (shops also fetch goods with their own trucks in CS2)."
+"RULES_ENABLED","Keep semi-trailers away","Checkbox: main switch of the mod. Semi-trailer = truck tractor with trailer."
+"RULES_ENABLED_DESC","Main switch. Big trucks with a trailer stay away from the buildings you tick in the tab Buildings.
+Small trucks come instead, and they come more often because less fits inside.
+Some goods (grain, wood, steel, vehicles ...) only exist on big trucks. Those still come with a big truck.","Tooltip of RULES_ENABLED."
+"LOG_STATUS","Write rule status to log","Button: writes a status line to the file NoBigTruck.log."
+"LOG_STATUS_DESC","Writes to NoBigTruck.log how many orders were made smaller and how many semi-trailers were switched (also done every 5 minutes).","Tooltip of LOG_STATUS. Keep the file name NoBigTruck.log."
+"KIND_COMMERCIAL","Commercial (shops, restaurants)","Checkbox: building kind commercial zone."
+"KIND_COMMERCIAL_DESC","Shops and restaurants, also the ones below apartments. They pick up their goods with small trucks.
+Exception: car dealers, because vehicles only come on big trucks.","Tooltip of KIND_COMMERCIAL. Mixed = the game's mixed housing zone (homes above shops)."
+"KIND_OFFICE","Offices","Checkbox: building kind office zone."
+"KIND_OFFICE_DESC","Offices pick up electronics, large orders with a big truck. If ticked, they use small trucks and drive more often. Also covers construction material for offices.","Tooltip of KIND_OFFICE."
+"KIND_RESIDENTIAL","Residential","Checkbox: building kind residential zone."
+"KIND_RESIDENTIAL_DESC","Homes get timber and concrete while they are being built. If ticked, small trucks bring it.","Tooltip of KIND_RESIDENTIAL. Construction material = timber and concrete delivered to new buildings."
+"KIND_INDUSTRY","Industry","Checkbox: building kind industrial zone (factories). Same text as in No Big Truck Revisited for Cities: Skylines."
+"KIND_INDUSTRY_DESC","Factories in industrial zones, also from factory to factory. Only a few goods can switch to small trucks here, such as plastics and timber. Most factory goods only exist on big trucks.
+
+Harder to play: plastics and timber then come in delivery vans, about five times as many trips. Factories keep less in stock and the industrial streets get busier.","Tooltip of KIND_INDUSTRY."
+"KIND_WAREHOUSE","Warehouse","Checkbox: building kind warehouse. Same text as in No Big Truck Revisited for Cities: Skylines."
+"KIND_WAREHOUSE_DESC","Warehouses in industrial zones. Cargo stations, harbours and outside connections always keep their big trucks.","Tooltip of KIND_WAREHOUSE. Outside connections = highway, train, ship and plane connections at the map edge."
+"KIND_EXTRACTOR","Extractors","Checkbox: building kind extractor (farms, forestry, ore and oil extraction in specialized industry areas)."
+"KIND_EXTRACTOR_DESC","Farms, forestry, ore and oil. You will hardly see a difference here: most of their goods only exist on big trucks or already come without a trailer.","Tooltip of KIND_EXTRACTOR."
+"KIND_SERVICE","Service buildings","Checkbox: building kind city service (buildings the player places, not zoned)."
+"KIND_SERVICE_DESC","City buildings you place yourself, such as hospitals, schools and post offices.","Tooltip of KIND_SERVICE."
+"MAX_FRONT","Max. frontage (cells, 0 = no limit)","Slider below each building kind: the rule only covers buildings whose lot is at most this many cells wide along the road. 0 = no limit. Cells = the game's 8 m grid squares. Keep short."
+"MAX_FRONT_DESC","How wide is the building along the road? Just count the squares (cells).
+
+Example: you set 3. Buildings with 1, 2 or 3 squares get small trucks. From 4 squares on, big trucks may come too.
+0 = no limit. All buildings of this kind get their deliveries only by small trucks and delivery vans. No big trucks come, except with goods that only exist on big trucks.","Tooltip of MAX_FRONT, shown for every building kind. Explain it as simply as possible. Squares = the game's 8 m zoning cells. Big truck = with trailer, small truck = without trailer."
+"MAX_DEPTH","Max. depth (cells, 0 = no limit)","Slider below each building kind: the rule only covers buildings whose lot is at most this many cells deep, measured away from the road. 0 = no limit. Keep short."
+"MAX_DEPTH_DESC","How far does the lot go back from the road? Just count the squares (cells).
+
+Example: you set 2. Lots with 1 or 2 squares get small trucks. From 3 squares on, big trucks may come too.
+0 = depth does not matter.
+
+Tip: leave it at 0 if a small shop has a big car park behind it.","Tooltip of MAX_DEPTH, shown for every building kind. Explain it as simply as possible. Squares = the game's 8 m zoning cells."
+"DUMP_ON_LOAD","Write truck list after loading","Developer tool checkbox: writes files with all delivery trucks when a city is loaded."
+"DUMP_ON_LOAD_DESC","Writes all delivery trucks and the truck combinations the game chooses from to ModsData\NoBigTruck each time a city has finished loading.","Tooltip of DUMP_ON_LOAD. Keep the folder name ModsData\NoBigTruck."
+"DUMP_NOW","Write truck list now","Developer tool button."
+"DUMP_NOW_DESC","Writes the truck list immediately. The truck combinations are only known while a city is loaded.","Tooltip of DUMP_NOW."
+"CENSUS_ENABLED","Count delivery trucks","Developer tool checkbox: counts new delivery trucks while the city runs."
+"CENSUS_ENABLED_DESC","Counts every new delivery truck by source, target and size while the city is running, and writes the stock of the companies to a file every 5 minutes. Changes nothing in the game.","Tooltip of CENSUS_ENABLED."
+"WRITE_CENSUS","Write truck count now","Developer tool button: writes the counted trucks to a file."
+"WRITE_CENSUS_DESC","Writes the counted trucks to ModsData\NoBigTruck and starts counting again.","Tooltip of WRITE_CENSUS. Keep the folder name ModsData\NoBigTruck."
+"MEASURE_PERF","Measure performance","Developer tool checkbox: measures how much computing time the mod needs."
+"MEASURE_PERF_DESC","Measures how much time the mod needs per frame. The result is written to NoBigTruck.log with the rule status, every 5 minutes or with the button.","Tooltip of MEASURE_PERF. Keep the file name NoBigTruck.log."

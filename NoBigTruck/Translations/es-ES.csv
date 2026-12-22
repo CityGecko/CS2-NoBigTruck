@@ -1,0 +1,73 @@
+"TAB_GENERAL","General"
+"TAB_BUILDINGS","Edificios"
+"TAB_SUPPORT","Soporte"
+"MOD_VERSION","Versión del mod"
+"MOD_VERSION_DESC","Indícala cuando informes de un problema."
+"TAB_HELP","Cómo se usa"
+"HELP_1","1. Abre la pestaña Edificios y marca dónde no deben llegar camiones grandes con remolque. Comercios, oficinas y viviendas ya están marcados."
+"HELP_2","2. Tamaño: comercios, oficinas y viviendas de hasta 2 cuadrados a lo largo de la calle reciben camiones pequeños (fachada 2). Ajusta la fachada o la profundidad debajo de la casilla. 0 = sin límite: todos los edificios de este tipo."
+"HELP_3","3. El cambio se aplica a las nuevas entregas. Los camiones que ya están en camino terminan su viaje."
+"HELP_4","4. Los camiones pequeños cargan menos, así que vienen más a menudo. Las mercancías que solo existen en camiones grandes, como el acero o los vehículos, siguen llegando en camión grande."
+"HELP_5","5. Las opciones valen para todas tus ciudades. Puedes cambiarlas en cualquier momento."
+"GROUP_RESET","Restablecer"
+"RESET_ALL","Restablecer todas las opciones"
+"RESET_ALL_DESC","Devuelve todas las opciones de este mod a como estaban tras instalarlo."
+"RESET_ALL_WARNING","¿Restablecer todas las opciones de No Big Truck evo?"
+"RESET_BUILDINGS","Restablecer edificios"
+"RESET_BUILDINGS_DESC","Devuelve las casillas y los tamaños de todos los tipos de edificio a como estaban tras instalar el mod. Las demás opciones no cambian."
+"RESET_BUILDINGS_WARNING","¿Restablecer todas las casillas y tamaños de la pestaña Edificios?"
+"GROUP_LOG","Archivos de registro"
+"OPEN_LOG","Abrir registro del mod"
+"OPEN_LOG_DESC","Abre NoBigTruck.log. Adjunta este archivo cuando informes de un problema."
+"OPEN_GAME_LOG","Abrir registro del juego"
+"OPEN_GAME_LOG_DESC","Abre Player.log, el registro del propio juego."
+"GROUP_TEST","Herramientas de prueba"
+"OPEN_FOLDER","Abrir carpeta con los archivos"
+"OPEN_FOLDER_DESC","Abre ModsData\NoBigTruck. Ahí se guardan la lista de camiones y el recuento de camiones."
+"GROUP_RULES","Reglas"
+"GROUP_KINDS","Sin semirremolques hacia o desde"
+"RULES_ENABLED","Mantener lejos los semirremolques"
+"RULES_ENABLED_DESC","Interruptor principal. Los camiones grandes con remolque no van a los edificios que marques en la pestaña Edificios.
+En su lugar vienen camiones pequeños, y vienen más a menudo porque cabe menos.
+Algunas mercancías (grano, madera, acero, vehículos ...) solo existen en camiones grandes. Esas siguen llegando en camión grande."
+"LOG_STATUS","Escribir estado de las reglas en el registro"
+"LOG_STATUS_DESC","Escribe en NoBigTruck.log cuántos pedidos se hicieron más pequeños y cuántos semirremolques se cambiaron (también cada 5 minutos)."
+"KIND_COMMERCIAL","Comercial (tiendas, restaurantes)"
+"KIND_COMMERCIAL_DESC","Tiendas y restaurantes, también los que están bajo viviendas. Recogen sus mercancías con camiones pequeños.
+Excepción: concesionarios de coches, porque los vehículos solo llegan en camiones grandes."
+"KIND_OFFICE","Oficinas"
+"KIND_OFFICE_DESC","Las oficinas recogen electrónica, pedidos grandes con un camión grande. Si está marcado, usan camiones pequeños y viajan más a menudo. También incluye el material de construcción para oficinas."
+"KIND_RESIDENTIAL","Residencial"
+"KIND_RESIDENTIAL_DESC","Las viviendas reciben madera y hormigón mientras se construyen. Si está marcado, lo traen camiones pequeños."
+"KIND_INDUSTRY","Industria"
+"KIND_INDUSTRY_DESC","Fábricas en zonas industriales, también de fábrica a fábrica. Aquí solo unas pocas mercancías pueden pasar a camiones pequeños, como plásticos y madera. La mayoría de las mercancías de fábrica solo existen en camiones grandes.
+
+Más difícil de jugar: plásticos y madera llegan entonces en furgonetas, unas cinco veces más viajes. Las fábricas guardan menos existencias y las calles industriales se llenan más."
+"KIND_WAREHOUSE","Almacenes"
+"KIND_WAREHOUSE_DESC","Almacenes en zonas industriales. Las estaciones de carga, los puertos y las conexiones exteriores siempre conservan sus camiones grandes."
+"KIND_EXTRACTOR","Extractores"
+"KIND_EXTRACTOR_DESC","Granjas, silvicultura, mineral y petróleo. Aquí apenas notarás diferencia: la mayoría de sus mercancías solo existen en camiones grandes o ya llegan sin remolque."
+"KIND_SERVICE","Edificios de servicio"
+"KIND_SERVICE_DESC","Edificios de la ciudad que colocas tú mismo, como hospitales, escuelas y oficinas de correos."
+"MAX_FRONT","Fachada máx. (celdas, 0 = sin límite)"
+"MAX_FRONT_DESC","¿Cuánto mide el edificio a lo largo de la calle? Solo cuenta los cuadrados (celdas).
+
+Ejemplo: pones 3. Los edificios con 1, 2 o 3 cuadrados reciben camiones pequeños. A partir de 4 cuadrados también pueden venir camiones grandes.
+0 = sin límite. Todos los edificios de este tipo reciben sus entregas solo con camiones pequeños y furgonetas. No vienen camiones grandes, salvo con mercancías que solo existen en camiones grandes."
+"MAX_DEPTH","Profundidad máx. (celdas, 0 = sin límite)"
+"MAX_DEPTH_DESC","¿Cuánto se adentra la parcela desde la calle? Solo cuenta los cuadrados (celdas).
+
+Ejemplo: pones 2. Las parcelas con 1 o 2 cuadrados reciben camiones pequeños. A partir de 3 cuadrados también pueden venir camiones grandes.
+0 = la profundidad no importa.
+
+Consejo: déjalo en 0 si una tienda pequeña tiene un gran aparcamiento detrás."
+"DUMP_ON_LOAD","Escribir lista de camiones tras cargar"
+"DUMP_ON_LOAD_DESC","Cada vez que una ciudad termina de cargarse, escribe en ModsData\NoBigTruck todos los camiones de reparto y las combinaciones de camiones entre las que elige el juego."
+"DUMP_NOW","Escribir lista de camiones ahora"
+"DUMP_NOW_DESC","Escribe la lista de camiones de inmediato. Las combinaciones de camiones solo se conocen mientras hay una ciudad cargada."
+"CENSUS_ENABLED","Contar camiones de reparto"
+"CENSUS_ENABLED_DESC","Cuenta cada nuevo camión de reparto por origen, destino y tamaño mientras la ciudad funciona, y escribe las existencias de las empresas en un archivo cada 5 minutos. No cambia nada en el juego."
+"WRITE_CENSUS","Escribir recuento de camiones ahora"
+"WRITE_CENSUS_DESC","Escribe los camiones contados en ModsData\NoBigTruck y empieza a contar de nuevo."
+"MEASURE_PERF","Medir rendimiento"
+"MEASURE_PERF_DESC","Mide cuánto tiempo necesita el mod por fotograma. El resultado se escribe en NoBigTruck.log junto con el estado de las reglas, cada 5 minutos o con el botón."

@@ -1,0 +1,73 @@
+"TAB_GENERAL","Umum"
+"TAB_BUILDINGS","Bangunan"
+"TAB_SUPPORT","Dukungan"
+"MOD_VERSION","Versi mod"
+"MOD_VERSION_DESC","Sebutkan versi ini saat melaporkan masalah."
+"TAB_HELP","Cara menggunakan"
+"HELP_1","1. Buka tab Bangunan dan centang tempat yang tidak boleh didatangi truk besar dengan trailer. Toko, kantor, dan rumah sudah dicentang."
+"HELP_2","2. Ukuran: toko, kantor, dan rumah dengan lebar hingga 2 kotak di sepanjang jalan mendapat truk kecil (lebar muka 2). Atur lebar muka atau kedalaman di bawah kotak centang. 0 = tanpa batas: semua bangunan jenis ini."
+"HELP_3","3. Perubahan berlaku untuk pengiriman baru. Truk yang sudah di jalan menyelesaikan perjalanannya."
+"HELP_4","4. Truk kecil membawa lebih sedikit, jadi datang lebih sering. Barang yang hanya ada di truk besar, seperti baja atau kendaraan, tetap datang dengan truk besar."
+"HELP_5","5. Opsi berlaku untuk semua kotamu. Kamu bisa mengubahnya kapan saja."
+"GROUP_RESET","Atur ulang"
+"RESET_ALL","Atur ulang semua opsi"
+"RESET_ALL_DESC","Mengembalikan semua opsi mod ini seperti setelah dipasang."
+"RESET_ALL_WARNING","Atur ulang semua opsi No Big Truck evo?"
+"RESET_BUILDINGS","Atur ulang bangunan"
+"RESET_BUILDINGS_DESC","Mengembalikan centang dan ukuran semua jenis bangunan seperti setelah dipasang. Opsi lain tetap seperti semula."
+"RESET_BUILDINGS_WARNING","Atur ulang semua centang dan ukuran di tab Bangunan?"
+"GROUP_LOG","Berkas log"
+"OPEN_LOG","Buka log mod"
+"OPEN_LOG_DESC","Membuka NoBigTruck.log. Lampirkan berkas ini saat melaporkan masalah."
+"OPEN_GAME_LOG","Buka log gim"
+"OPEN_GAME_LOG_DESC","Membuka Player.log, log dari gim itu sendiri."
+"GROUP_TEST","Alat uji"
+"OPEN_FOLDER","Buka folder berkas"
+"OPEN_FOLDER_DESC","Membuka ModsData\NoBigTruck. Daftar truk dan hitungan truk disimpan di sana."
+"GROUP_RULES","Aturan"
+"GROUP_KINDS","Tanpa semi-trailer ke atau dari"
+"RULES_ENABLED","Jauhkan semi-trailer"
+"RULES_ENABLED_DESC","Sakelar utama. Truk besar dengan trailer tidak pergi ke bangunan yang kamu centang di tab Bangunan.
+Sebagai gantinya datang truk kecil, lebih sering, karena muatannya lebih sedikit.
+Beberapa barang (gandum, kayu, baja, kendaraan ...) hanya ada di truk besar. Barang itu tetap datang dengan truk besar."
+"LOG_STATUS","Tulis status aturan ke log"
+"LOG_STATUS_DESC","Menulis ke NoBigTruck.log berapa pesanan yang diperkecil dan berapa semi-trailer yang diganti (juga setiap 5 menit)."
+"KIND_COMMERCIAL","Komersial (toko, restoran)"
+"KIND_COMMERCIAL_DESC","Toko dan restoran, juga yang berada di bawah apartemen. Mereka mengambil barang dengan truk kecil.
+Pengecualian: dealer mobil, karena kendaraan hanya datang dengan truk besar."
+"KIND_OFFICE","Kantor"
+"KIND_OFFICE_DESC","Kantor mengambil elektronik dalam pesanan besar dengan truk besar. Jika dicentang, mereka memakai truk kecil dan lebih sering bolak-balik. Termasuk juga bahan bangunan untuk kantor."
+"KIND_RESIDENTIAL","Perumahan"
+"KIND_RESIDENTIAL_DESC","Rumah menerima kayu dan beton selama dibangun. Jika dicentang, truk kecil yang mengantarnya."
+"KIND_INDUSTRY","Industri"
+"KIND_INDUSTRY_DESC","Pabrik di zona industri, juga dari pabrik ke pabrik. Di sini hanya sedikit barang yang bisa beralih ke truk kecil, seperti plastik dan kayu olahan. Sebagian besar barang pabrik hanya ada di truk besar.
+
+Lebih sulit dimainkan: plastik dan kayu olahan lalu datang dengan mobil boks, sekitar lima kali lebih banyak perjalanan. Pabrik menyimpan stok lebih sedikit dan jalan industri lebih ramai."
+"KIND_WAREHOUSE","Gudang"
+"KIND_WAREHOUSE_DESC","Gudang di zona industri. Stasiun kargo, pelabuhan, dan koneksi luar selalu tetap memakai truk besar."
+"KIND_EXTRACTOR","Ekstraksi"
+"KIND_EXTRACTOR_DESC","Pertanian, kehutanan, bijih, dan minyak. Di sini hampir tidak ada bedanya: sebagian besar barangnya hanya ada di truk besar atau sudah datang tanpa trailer."
+"KIND_SERVICE","Bangunan layanan"
+"KIND_SERVICE_DESC","Bangunan kota yang kamu tempatkan sendiri, seperti rumah sakit, sekolah, dan kantor pos."
+"MAX_FRONT","Lebar muka maks. (sel, 0 = tanpa batas)"
+"MAX_FRONT_DESC","Seberapa lebar bangunan di sepanjang jalan? Hitung saja kotaknya (sel).
+
+Contoh: kamu atur 3. Bangunan dengan 1, 2, atau 3 kotak mendapat truk kecil. Mulai 4 kotak, truk besar juga bisa datang.
+0 = tanpa batas. Semua bangunan jenis ini menerima kiriman hanya dengan truk kecil dan mobil boks. Truk besar tidak datang, kecuali untuk barang yang hanya ada di truk besar."
+"MAX_DEPTH","Kedalaman maks. (sel, 0 = tanpa batas)"
+"MAX_DEPTH_DESC","Seberapa jauh lahan memanjang ke belakang dari jalan? Hitung saja kotaknya (sel).
+
+Contoh: kamu atur 2. Lahan dengan 1 atau 2 kotak mendapat truk kecil. Mulai 3 kotak, truk besar juga bisa datang.
+0 = kedalaman tidak berpengaruh.
+
+Tip: biarkan 0 jika toko kecil punya tempat parkir besar di belakangnya."
+"DUMP_ON_LOAD","Tulis daftar truk setelah memuat"
+"DUMP_ON_LOAD_DESC","Setiap kali kota selesai dimuat, menulis semua truk pengiriman dan kombinasi truk yang dipilih gim ke ModsData\NoBigTruck."
+"DUMP_NOW","Tulis daftar truk sekarang"
+"DUMP_NOW_DESC","Menulis daftar truk segera. Kombinasi truk hanya diketahui saat kota sedang dimuat."
+"CENSUS_ENABLED","Hitung truk pengiriman"
+"CENSUS_ENABLED_DESC","Menghitung setiap truk pengiriman baru menurut asal, tujuan, dan ukuran selama kota berjalan, dan menulis stok perusahaan ke berkas setiap 5 menit. Tidak mengubah apa pun di gim."
+"WRITE_CENSUS","Tulis hitungan truk sekarang"
+"WRITE_CENSUS_DESC","Menulis truk yang terhitung ke ModsData\NoBigTruck dan mulai menghitung lagi."
+"MEASURE_PERF","Ukur kinerja"
+"MEASURE_PERF_DESC","Mengukur berapa lama waktu yang dibutuhkan mod per bingkai. Hasilnya ditulis ke NoBigTruck.log bersama status aturan, setiap 5 menit atau dengan tombol."

@@ -1,0 +1,73 @@
+"TAB_GENERAL","Yleiset"
+"TAB_BUILDINGS","Rakennukset"
+"TAB_SUPPORT","Tuki"
+"MOD_VERSION","Modin versio"
+"MOD_VERSION_DESC","Mainitse se, kun ilmoitat ongelmasta."
+"TAB_HELP","Näin se toimii"
+"HELP_1","1. Avaa välilehti Rakennukset ja rastita, mistä isojen perävaunullisten rekkojen pitää pysyä poissa. Liikkeet, toimistot ja asunnot on jo rastitettu."
+"HELP_2","2. Koko: liikkeet, toimistot ja asunnot, joissa on enintään 2 ruutua tien suuntaan, saavat pieniä kuorma-autoja (julkisivu 2). Aseta julkisivun leveys tai syvyys valintaruudun alla. 0 = ei rajaa: kaikki tämän tyypin rakennukset."
+"HELP_3","3. Muutos koskee uusia toimituksia. Jo matkalla olevat kuorma-autot ajavat matkansa loppuun."
+"HELP_4","4. Pienet kuorma-autot kuljettavat vähemmän, joten ne tulevat useammin. Tavarat, joita on vain isoissa rekoissa, kuten teräs tai ajoneuvot, tulevat yhä isolla rekalla."
+"HELP_5","5. Asetukset koskevat kaikkia kaupunkejasi. Voit muuttaa niitä milloin tahansa."
+"GROUP_RESET","Palauta"
+"RESET_ALL","Palauta kaikki asetukset"
+"RESET_ALL_DESC","Palauttaa kaikki tämän modin asetukset asennuksen jälkeiseen tilaan."
+"RESET_ALL_WARNING","Palautetaanko kaikki No Big Truck evon asetukset?"
+"RESET_BUILDINGS","Palauta rakennukset"
+"RESET_BUILDINGS_DESC","Palauttaa kaikkien rakennustyyppien rastit ja koot asennuksen jälkeiseen tilaan. Muut asetukset pysyvät ennallaan."
+"RESET_BUILDINGS_WARNING","Palautetaanko kaikki rastit ja koot välilehdellä Rakennukset?"
+"GROUP_LOG","Lokitiedostot"
+"OPEN_LOG","Avaa modin loki"
+"OPEN_LOG_DESC","Avaa NoBigTruck.log-tiedoston. Liitä tämä tiedosto, kun ilmoitat ongelmasta."
+"OPEN_GAME_LOG","Avaa pelin loki"
+"OPEN_GAME_LOG_DESC","Avaa Player.log-tiedoston, pelin oman lokin."
+"GROUP_TEST","Testityökalut"
+"OPEN_FOLDER","Avaa tiedostojen kansio"
+"OPEN_FOLDER_DESC","Avaa kansion ModsData\NoBigTruck. Kuorma-autoluettelo ja kuorma-autolaskenta tallennetaan sinne."
+"GROUP_RULES","Säännöt"
+"GROUP_KINDS","Ei puoliperävaunuja kohteisiin tai niistä"
+"RULES_ENABLED","Pidä puoliperävaunut poissa"
+"RULES_ENABLED_DESC","Pääkytkin. Isot perävaunulliset rekat eivät aja rakennuksiin, jotka rastitat välilehdellä Rakennukset.
+Niiden tilalle tulee pieniä kuorma-autoja, ja useammin, koska niihin mahtuu vähemmän.
+Joitakin tavaroita (vilja, puu, teräs, ajoneuvot ...) on vain isoissa rekoissa. Ne tulevat yhä isolla rekalla."
+"LOG_STATUS","Kirjoita sääntöjen tila lokiin"
+"LOG_STATUS_DESC","Kirjoittaa NoBigTruck.log-tiedostoon, montako tilausta pienennettiin ja montako puoliperävaunua vaihdettiin (myös 5 minuutin välein)."
+"KIND_COMMERCIAL","Kauppa (liikkeet, ravintolat)"
+"KIND_COMMERCIAL_DESC","Liikkeet ja ravintolat, myös asuntojen alla olevat. Ne hakevat tavaransa pienillä kuorma-autoilla.
+Poikkeus: autoliikkeet, koska ajoneuvot tulevat vain isoilla rekoilla."
+"KIND_OFFICE","Toimistot"
+"KIND_OFFICE_DESC","Toimistot hakevat elektroniikkaa isoina tilauksina isolla rekalla. Rastitettuna ne käyttävät pieniä kuorma-autoja ja ajavat useammin. Koskee myös toimistojen rakennusmateriaaleja."
+"KIND_RESIDENTIAL","Asunnot"
+"KIND_RESIDENTIAL_DESC","Asunnot saavat puuta ja betonia rakentamisen aikana. Rastitettuna pienet kuorma-autot tuovat ne."
+"KIND_INDUSTRY","Teollisuus"
+"KIND_INDUSTRY_DESC","Tehtaat teollisuusalueilla, myös tehtaalta tehtaalle. Täällä vain harvat tavarat voivat siirtyä pieniin kuorma-autoihin, kuten muovi ja puutavara. Useimpia tehdastavaroita on vain isoissa rekoissa.
+
+Vaikeampi pelata: muovi ja puutavara tulevat silloin pakettiautoilla, noin viisi kertaa enemmän ajoja. Tehtailla on vähemmän varastoa, ja teollisuuskadut ruuhkautuvat."
+"KIND_WAREHOUSE","Varastorakennus"
+"KIND_WAREHOUSE_DESC","Varastot teollisuusalueilla. Rahtiasemat, satamat ja ulkoiset yhteydet pitävät aina isot rekkansa."
+"KIND_EXTRACTOR","Raaka-ainetuotanto"
+"KIND_EXTRACTOR_DESC","Maatilat, metsätalous, malmi ja öljy. Tässä tuskin huomaat eroa: useimpia niiden tavaroita on vain isoissa rekoissa, tai ne tulevat jo ilman perävaunua."
+"KIND_SERVICE","Palvelurakennukset"
+"KIND_SERVICE_DESC","Kaupungin rakennukset, jotka sijoitat itse, kuten sairaalat, koulut ja postitoimistot."
+"MAX_FRONT","Julkisivu enint. (ruutua, 0 = ei rajaa)"
+"MAX_FRONT_DESC","Kuinka leveä rakennus on tien suuntaan? Laske vain ruudut.
+
+Esimerkki: asetat 3. Rakennukset, joissa on 1, 2 tai 3 ruutua, saavat pieniä kuorma-autoja. 4 ruudusta alkaen voi tulla myös isoja rekkoja.
+0 = ei rajaa. Kaikki tämän tyypin rakennukset saavat toimituksensa vain pienillä kuorma-autoilla ja pakettiautoilla. Isoja rekkoja ei tule, paitsi tavaroille, joita on vain isoissa rekoissa."
+"MAX_DEPTH","Syvyys enint. (ruutua, 0 = ei rajaa)"
+"MAX_DEPTH_DESC","Kuinka kauas tontti ulottuu tieltä taaksepäin? Laske vain ruudut.
+
+Esimerkki: asetat 2. Tontit, joissa on 1 tai 2 ruutua, saavat pieniä kuorma-autoja. 3 ruudusta alkaen voi tulla myös isoja rekkoja.
+0 = syvyydellä ei ole väliä.
+
+Vinkki: jätä 0, jos pienen liikkeen takana on iso pysäköintialue."
+"DUMP_ON_LOAD","Kirjoita kuorma-autoluettelo latauksen jälkeen"
+"DUMP_ON_LOAD_DESC","Kirjoittaa aina kaupungin latauduttua kaikki jakeluautot ja kuorma-autoyhdistelmät, joista peli valitsee, kansioon ModsData\NoBigTruck."
+"DUMP_NOW","Kirjoita kuorma-autoluettelo nyt"
+"DUMP_NOW_DESC","Kirjoittaa kuorma-autoluettelon heti. Kuorma-autoyhdistelmät tunnetaan vain, kun kaupunki on ladattuna."
+"CENSUS_ENABLED","Laske jakeluautot"
+"CENSUS_ENABLED_DESC","Laskee jokaisen uuden jakeluauton lähteen, kohteen ja koon mukaan kaupungin ollessa käynnissä ja kirjoittaa yritysten varastot tiedostoon 5 minuutin välein. Ei muuta pelissä mitään."
+"WRITE_CENSUS","Kirjoita kuorma-autolaskenta nyt"
+"WRITE_CENSUS_DESC","Kirjoittaa lasketut kuorma-autot kansioon ModsData\NoBigTruck ja aloittaa laskennan alusta."
+"MEASURE_PERF","Mittaa suorituskyky"
+"MEASURE_PERF_DESC","Mittaa, paljonko aikaa modi tarvitsee ruutua kohden. Tulos kirjoitetaan NoBigTruck.log-tiedostoon sääntöjen tilan kanssa, 5 minuutin välein tai painikkeella."
